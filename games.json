@@ -246428,11 +246428,22 @@
   {
     "title": "The Boss Gangster: Criminal Empire",
     "url": "https://steamrip.com/the-boss-gangster-criminal-empire-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "This is an open-world criminal empire simulator. Build Your Criminal Empire From the Streets Up. Steal cars, run illegal businesses, recruit your own crime family and conquer the city in a seamless open-world criminal empire simulator. Every crime, business and territory is connected, allowing you to build your organization from a small-time hustler into the city’s most powerful kingpin. A True Criminal Playground Choose how your empire begins. Become a car thief, drug producer, nightclub owner, dealer or crime boss. Every path leads to the same goal: control the city. Key Features Build Your Criminal Empire: Start with nothing and rise from a small-time hustler to the city’s most powerful crime boss. Commit Crimes Your Way: Steal cars, pickpocket civilians, rob targets, evade the police, and complete criminal jobs across the city. Run Illegal Businesses: Build warehouses, manage nightclubs, automate production chains, and expand your criminal network. Recruit Your Crime Family: Hire gangsters, assign criminal operations, eliminate rival families, and take control of every district. Conquer the City: Fight for control of 11 unique districts, eliminate rival families, earn Prestige, and dominate the city’s criminal underworld. Living Open World: NPCs, police, traffic, businesses, and rival organizations react dynamically to your actions. Vehicle Theft & Customization: Steal, customize, upgrade, race, or dismantle vehicles for profit. Deep Progression System: Unlock skills, improve your abilities, expand your businesses, and discover new ways to build your empire. Every System is Connected: Crimes, businesses, territories, economy, and progression work together to create one seamless criminal empire simulation.",
+    "cover_image": "https://i4.imageban.ru/out/2026/12/01/944e0640b48225c15078bbaef87b6128.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2774040/eded3e64e918bf39598c80b59bcc5f436c45528d/ss_eded3e64e918bf39598c80b59bcc5f436c45528d.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2774040/edd41f811385641c09774b176b2752222e9a2ce8/ss_edd41f811385641c09774b176b2752222e9a2ce8.1920x1080.jpg"
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/59/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/58/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/56/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/51/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/20/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/boss-gangster-criminal-empire/screenshots/",
+      "http://s01.riotpixels.net/data/a2/ad/a2ad2c82-bc42-4f99-a60d-d0130b5ea3df.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/9a/48/9a48206a-621a-41bf-a873-d74dc310f7c2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cf/7a/cf7a23ca-39b1-4c21-be53-314a06eb4a30.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/63/50/6350a717-bc87-4a11-8394-f8881f835661.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/31/ff/31fff4c1-fa16-4afa-9293-585b6f2d32eb.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e4/29/e429dc60-86bc-47f0-8408-f0aeb2ff23ac.jpg.240p.jpg"
     ],
     "system_requirements": {
       "notes": "Requires a 64-bit processor and operating system",
@@ -246454,15 +246465,24 @@
     "size": "1.8 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/c8zft4rzkazx",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/the-boss-gangster-criminal-empire/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Lifestyle",
+      "Managerial",
+      "Open world",
+      "First-person",
+      "Third-person",
+      "Top-down",
+      "3D"
+    ],
+    "company": "BEF Games, Tripwire Interactive",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2774040/267947146/796546f8e23a3879f40c2770cf5438703e9cbb39/1793096476/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Ecstatica",
@@ -250528,6 +250548,224 @@
       "Version": "v1.0.7 | Full Version"
     },
     "size": "537 MB",
+    "languages": "ENG",
+    "bzzhr_url": null,
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Flick",
+    "url": "https://steamrip.com/flick-free-download/",
+    "description": "FLICK is a short first-person horror game scientifically engineered to spike feelings of dread. “Flick” light switches on and off within a long-abandoned house to instantly shift the environment from a safe reality to a blood-soaked echo where grisly puzzles manifest. But every flick of the switch is a gamble, for within the haunted memories of the house, something from the deep past has awoken… KEY FEATURES Reality Shifting: Toggling a light switch instantly alters a room from a safe reality to a horrifying echo where critical items and mind-bending puzzles manifest. Fractured Storyline: Search through the remnants of your family’s desperate escape and unearth the sickening history of those who resided here long before you. Immersive Environments: Navigate highly detailed, oppressive rooms where atmospheric lighting and deep shadows conceal threats around every corner. Total Gameplay Time: Most gameplay runs will take around an hour, to an hour and a half Explore an oppressive home that serves as a physical record of past tragedies. What appears as a quiet, abandoned hallway in the dark twists into a gruesome tableau of atrocities the moment you flick the light switch. Wander through these fractured realities and sift through the blood and madness of the past to find a way out of the present. Progress by flicking each room’s light switches on and off. Toggling the lights alters the state of the room, shifting from a safe, clean reality to a horrific echo where keys, tools, and hidden paths manifest. But progress requires courage… Something twisted is hunting you through the house, following the echo of your footsteps and the memories unearthed by the lights. However, you need the light to progress, making every flick of the switch a gamble that might summon the very terror trying to tear you apart.",
+    "cover_image": "https://i4.imageban.ru/out/2026/11/24/10c7bea06c599ae9b96aef2cefdf450e.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/flick/screenshots/13/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/flick/screenshots/11/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/flick/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/flick/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/flick/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/flick/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/flick/screenshots/",
+      "http://s01.riotpixels.net/data/ee/5a/ee5ae4b2-96f3-4706-bba4-29e476f7efd5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/42/4f/424f6034-ec19-48e6-8c44-65bcfe615277.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/30/93/309387c4-df87-4522-b434-2034bab2ff4d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4e/3c/4e3cc5f5-6877-49c3-bafd-c2834c0c0476.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/83/50/8350a2d2-761b-4871-8310-097d6ceb7dfd.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/09/76/0976e082-61d5-4fb1-a2f3-92e0bb3535f9.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "Requires a 64-bit processor and operating system",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVidia 970 or equivalent",
+      "DirectX": "Version 11",
+      "Storage": "3200 MB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie, Simulation",
+      "Developer": "Inqdrop Studios",
+      "Platform": "PC",
+      "Game Size": "2.7 GB",
+      "Released By": "FLT emu",
+      "Version": "v1.0 | Full Version"
+    },
+    "size": "2.7 GB",
+    "languages": "ENG",
+    "bzzhr_url": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/flick/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Exploration",
+      "First-person",
+      "3D",
+      "Horror"
+    ],
+    "company": "Inqdrop Studios",
+    "updates": [],
+    "video": "https://video.fastly.steamstatic.com/store_trailers/4450660/587349459/0f9988b6c6e68e4c77f807a3d60b8c1b0a1cc70d/1795070848/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "SHRED A BILLION",
+    "url": "https://steamrip.com/shred-a-billion-free-download/",
+    "description": "Bust out sick tricks and combos in over 30 courses, hand crafted by a dude who lives and breathes Mountain Biking – every inch of trail will keep you on the edge and keep you coming back for more! With addictive game-play that’s straight to the point, it’s ideal to pick up and play for an instant adrenaline injection and addictive enough for longer shredding sessions. Game Features Remade with love, from the ground up to bring “Shred 1” into the modern era! “Flowy” level design based around the “pump” mechanic makes for a fun, addictive and authentic MTB gameplay experience Over 30 gnarly trails inspired by real world locations, video segments and MTB culture! Zero BS…Shred! Remastered’s “pickup and play” appeal is ideal for a quick adrenalin fix! Full controller support Bike geeks can nerd out over the references to MTB culture and licenced in-game products from Orange, Halo, Gusset and TSG. “Get your Shred on” to the awesome new soundtrack It hopefully has less bugs than the original! Made by a dude who lives and breathes mountain biking!",
+    "cover_image": "https://i5.imageban.ru/out/2021/12/02/5e0f9810e8d75facb2f95c19807ec38e.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/shred-downhill-mountain-biking/screenshots/14/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/shred-downhill-mountain-biking/screenshots/12/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/shred-downhill-mountain-biking/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/shred-downhill-mountain-biking/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/shred-downhill-mountain-biking/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/shred-downhill-mountain-biking/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/1a/89/1a89395f-6d02-40ff-92cd-71823682d925.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/94/70/9470f328-a458-42de-9a19-f254e22b922c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6d/75/6d751bbc-9d45-469c-b681-f6c24d2cb6a4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b4/51/b4516551-1cff-4e26-a4b4-fc73cc22b7dd.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a6/71/a67104fd-1be2-4664-a08a-95b5e69327a8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f8/4a/f84a2260-3a79-4ec1-8ba2-72866cc62f88.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "64-bit Windows 11",
+      "Processor": "Intel Core i7-4790K / AMD Ryzen 5 1500X",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 980 Ti 6GB / AMD Radeon RX 6500 XT",
+      "DirectX": "Version 11",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, RPG, Simulation, Strategy",
+      "Developer": "ImSoTiredStudio",
+      "Platform": "PC",
+      "Game Size": "204 MB",
+      "Released By": "Mr_GOLDBERG emu",
+      "Version": "Build 26910091 | Full Version"
+    },
+    "size": "204 MB",
+    "languages": "ENG",
+    "bzzhr_url": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/shred-remastered/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Sports",
+      "Bicycles",
+      "3D"
+    ],
+    "company": "ASBO Interactive",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Warhammer 40,000: Dawn of War IV",
+    "url": "https://steamrip.com/warhammer-40000-dawn-of-war-iv-free-download/",
+    "description": "All of Warhammer 40,000: Dawn of War in one definitive package. Experience this genre-defining Warhammer 40,000 classic in all its blood-soaked glory, including four complete campaigns, nine full-fledged factions, and over 100 maps – all in one game.",
+    "cover_image": "https://i2.imageban.ru/out/2025/08/15/6c7b88e0cfa1e78a613932c6f67551dc.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/warhammer-40-000-dawn-of-war-definitive-edition/screenshots/",
+      "http://s01.riotpixels.net/data/42/8f/428f2dde-0ebc-4170-bf02-61cb8784c028.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/24/29/242993f9-32ad-480d-985d-1df6eb4122a3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7c/75/7c75ff70-5e87-486e-ae4d-83378ab7c045.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b8/e6/b8e67716-e936-494e-9978-206cbd082bef.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/61/34/61349723-fa4d-4ba5-a7b7-a2af932cf729.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/af/d0/afd093a7-838b-4f76-9cb7-c7cd514a682a.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 11",
+      "Processor": "Intel Core i5-10600K, AMD Ryzen 5 2600X",
+      "Memory": "16 GB RAM",
+      "Graphics": "Nvidia GeForce GTX 1660, AMD RadeonRX 5700",
+      "Storage": "125 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Strategy",
+      "Developer": "KING Art",
+      "Platform": "PC",
+      "Game Size": "65.4 GB",
+      "Released By": "RUNE emu",
+      "Version": "Build 26978849 | Full Version"
+    },
+    "size": "65.4 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/jbh3bljikqtg",
+    "fitgirl_url": "https://fitgirl-repacks.site/warhammer-40000-dawn-of-war-definitive-edition/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Strategy",
+      "RTS",
+      "3D",
+      "Real-time"
+    ],
+    "company": "Relic Entertainment",
+    "updates": [
+      {
+        "name": "Warhammer_40000_Dawn_of_War_DE_Update_19.08.2025-ElAmigos.rar",
+        "url": "https://filecrypt.cc/Container/18CAEDBCB4.html"
+      },
+      {
+        "name": "Warhammer_40000_Dawn_of_War_DE_Update_28.08.2025-ElAmigos.rar",
+        "url": "https://filecrypt.cc/Container/BB46288A2D.html"
+      },
+      {
+        "name": "Warhammer_40000_Dawn_of_War_DE_Update_10.09.2025-ElAmigos.rar",
+        "url": "https://filecrypt.cc/Container/1F7FC4DF49.html"
+      },
+      {
+        "name": "Warhammer_40000_Dawn_of_War_DE_Update_02.10.2025-ElAmigos.rar",
+        "url": "https://filecrypt.cc/Container/98144B4BC1.html"
+      },
+      {
+        "name": "Warhammer.40000.Dawn.of.War.Definitive.Edition.Update.v2.1.1.Hotfix-ANOMALY.rar",
+        "url": "https://filecrypt.cc/Container/7624DB2483.html"
+      }
+    ],
+    "video": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3556750/extras/747073244983d7f0ea4ea0213c6a3db5.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Am I Nima",
+    "url": "https://steamrip.com/am-i-nima-free-download/",
+    "description": "You don’t remember who you are. Act like her. Talk like her. Am I Nima is a psychological -horror game where you play as Nima, a girl who has lost all her memories and is being trapped in the basement by her mother. To escape, all you have to do is pass your mom’s tests and convince her that you really are her daughter.\n\nAs you explore, you uncover words tied to the objects around you: a worn-out plushie, a locked drawer, an old note scribbled in hurried handwriting . These words represent Nima’s thoughts and emotions, giving you a peek into how Nima thinks and feels. However, to really find the truth, you must actively combine words in Nima’s mind, experimenting with different pairings to unlock deeper meanings and access buried memories .\n\nWhen it comes to the tests, you’ll use your new found words to direct the conversation . Choose your words carefully, as they will change how Nima responds to her mom. Will you tell her what she wants to hear? Or will you probe her for the truth? The more you uncover , the more questions arise: Why has your mother locked you in the basement? What do these tests mean? And are you really Nima? Arctic Drive",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://steamrip.com/wp-content/uploads/2026/11/am-i-nima-steamrip.jpg",
+      "https://steamrip.com/wp-content/uploads/2026/11/am-i-nima-screenshots-steamrip.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "i3–4150 CPU",
+      "Memory": "8 GB RAM",
+      "Graphics": "Intel HD Graphics Family",
+      "DirectX": "Version 11",
+      "Storage": "5 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "HO! Games",
+      "Platform": "PC",
+      "Game Size": "2.4 GB",
+      "Released By": "Mr_GOLDBERG emu | Ty userunicode (csrin)",
+      "Version": "v1.0.8 | Full Version"
+    },
+    "size": "2.4 GB",
     "languages": "ENG",
     "bzzhr_url": null,
     "fitgirl_url": null,
