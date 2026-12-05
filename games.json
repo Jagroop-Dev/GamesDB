@@ -251006,5 +251006,477 @@
     "source_cover": "fitgirl",
     "source_screenshots": "fitgirl",
     "source_description": "fitgirl"
+  },
+  {
+    "title": "Grand Theft Timeline",
+    "url": "https://steamrip.com/grand-theft-timeline-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4928450/fed11089b1d77cadbae82fcee99d1857ddb46d3e/ss_fed11089b1d77cadbae82fcee99d1857ddb46d3e.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4928450/0233122e4c45d5113ed17b3dc23b97bd78c1e7a9/ss_0233122e4c45d5113ed17b3dc23b97bd78c1e7a9.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10+",
+      "Processor": "Intel Core i5-7400 @ 3.3 GHz or AMD Ryzen 3 3300X",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1050-TI or AMD Radeon RX 5500 XT",
+      "Network": "Broadband Internet connection",
+      "Storage": "5 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Casual, Indie, RPG, Simulation, Early Access",
+      "Developer": "REAL PLAYERS",
+      "Platform": "PC",
+      "Game Size": "4.8 GB",
+      "Released By": "Unsteam + CSF",
+      "Version": "Build 26945369"
+    },
+    "size": "4.8 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/5rv5xetdqb1u",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Dirt Town",
+    "url": "https://steamrip.com/dirt-town-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4264ab7cf47c36bb135b3ee52b113b5bbf5eb59d/ss_4264ab7cf47c36bb135b3ee52b113b5bbf5eb59d.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/44cb59e63a77a6c718c23cc8ffed34b0e3e18d9e/ss_44cb59e63a77a6c718c23cc8ffed34b0e3e18d9e.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit, version 1809 or later",
+      "Processor": "6-core 64-bit CPU with AVX2, 3.5 GHz or faster",
+      "Memory": "16 GB RAM",
+      "Graphics": "DirectX 12 GPU with Shader Model 6.2: NVIDIA RTX 3060, AMD RX 6600, or newer",
+      "DirectX": "Version 12",
+      "Storage": "500 MB available space",
+      "Additional Notes": "Gamepad optional. Online play needs an internet connection. Early Access build: performance is still being optimised."
+    },
+    "game_info": {
+      "Genre": "Indie, Simulation, Early Access",
+      "Developer": "Skyturns",
+      "Platform": "PC",
+      "Game Size": "338.1 MB",
+      "Released By": "Unsteam + CSF",
+      "Version": "Build 27140130"
+    },
+    "size": "338.1 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/il1vxvkzduaq",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "How They Built the Pyramids",
+    "url": "https://steamrip.com/how-they-built-the-pyramids-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5458210/aa0c34e224da6eaebfeff76d67a303a4064be849/ss_aa0c34e224da6eaebfeff76d67a303a4064be849.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5458210/b92fa327629b16bac0866f53902473f5e00d28b1/ss_b92fa327629b16bac0866f53902473f5e00d28b1.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i3 3.0 GHz or Ryzen 3xxx",
+      "Memory": "4 GB RAM",
+      "Graphics": "Nvidia GeForce GTX 960",
+      "Network": "Broadband Internet connection",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "Pattez Games",
+      "Platform": "PC",
+      "Game Size": "469.9 MB",
+      "Released By": "uc-online2 + CSF",
+      "Version": "Build 27091805"
+    },
+    "size": "469.9 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/m0yphgtrpg8y",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Chained Beasts",
+    "url": "https://steamrip.com/chained-beasts-free-download/",
+    "description": "Step into the Colosseum chained to your friends. Chained Beasts is a co-op gladiator roguelike for 1-4 players, combining brutal combat with teamwork and slapstick moments. Can you gather your friends, crush your enemies, win the crowd and gain your freedom? Gladiatorial Combat Slash and hack your enemies in this brutal gladiator roguelike or use the environment against them. Hurl an urn at your foes or hurl your foes at an urn. Charge them into a wall of spikes or a pit of snakes. Throw your weapons to take down enemies from a distance but be sure you have another at hand or you might find yourself in trouble. Chained to Your Friends Don’t struggle alone, gather four ferocious friends and you’ll be chained together in cruel and creative ways. If you can’t coordinate you’ll end up tangled around a pillar or worse but synchronize your efforts and you can trip your enemies and turn the tables. Battle Brutal Bosses As your fame rises you will battle brutal bosses, heroes of the arena, armed to the teeth with every advantage at their disposal. The deck will be stacked against you but victory will bring you one step closer to Rome and a chance at freedom or revenge. Survive Ghastly Wounds Each day in the arena leaves you with new wounds to add to your misery. Struggle on with a painful limp, try to get by with a missing left eye or flail madly at hallucinations only you can see. There are potions to relieve your pain but the side effects can leave you with worse afflictions, perhaps surgery is the answer… Struggle Forges Character Do not lose hope, experience in the arena can also forge you into a brutal fighter. Learn powerful skills to overcome your foes. Win the crowd and they will always have your back. Save up money and buy equipment and weapons that can turn the tide in battle. Unlock new characters with powerful abilities. Each run will require that you take a different path.",
+    "cover_image": "https://i1.imageban.ru/out/2026/11/19/6518cfdb3064e6778b3c7264bd2c968e.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chained-beasts/screenshots/",
+      "http://s01.riotpixels.net/data/cf/aa/cfaa1080-d662-49d0-894b-07e5ac33f146.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/85/a6/85a63101-705e-406b-957f-42ca4f037f0e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/50/12/50122fd5-3d0a-4377-a6f1-2e6f68bd35a0.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/01/f5/01f54e95-0d62-4fa9-a0bb-2d521e596bb6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/28/48/28482dec-0620-4fd5-a08d-a30358ad6102.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/af/27/af27b2ae-772e-4775-87de-e42ccfb65b59.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i5-5257U, AMD Ryzen 3 1200 or equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "GeForce GTX 1050, AMD RX 460 or equivalent",
+      "Additional Notes": "At least 1 gamepad is required for same-screen co-op"
+    },
+    "game_info": {
+      "Genre": "Action",
+      "Developer": "Featherweight Games",
+      "Platform": "PC",
+      "Game Size": "1 GB",
+      "Released By": "GBE LAN fix, Ty Broove, cs.rin.ru + CSF",
+      "Version": "Build 26940440"
+    },
+    "size": "1 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/no87vnivj550",
+    "fitgirl_url": "https://fitgirl-repacks.site/chained-beasts/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Arcade",
+      "Beat 'em up (Brawler)",
+      "Top-down",
+      "2D"
+    ],
+    "company": "Featherweight Games",
+    "updates": [],
+    "video": "https://video.fastly.steamstatic.com/store_trailers/3569420/1925099071/850b48256f3af5347d1ecd1187647294b809bd85/1788749381/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "One More Lawn",
+    "url": "https://steamrip.com/one-more-lawn-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5378110/d41cfbdbef3c429cbb0134aa399f770e3d2416b1/ss_d41cfbdbef3c429cbb0134aa399f770e3d2416b1.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5378110/680faaa3af50898d3205e13c55fcbec863f767c8/ss_680faaa3af50898d3205e13c55fcbec863f767c8.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-4460 / AMD Ryzen 3 1200",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 960 / AMD Radeon RX 460 (2 GB de VRAM)",
+      "DirectX": "Version 11",
+      "Network": "Broadband Internet connection",
+      "Storage": "2 GB available space",
+      "Additional Notes": "1080p at low settings or 720p at medium. Online co-op requires Steam to be running and signed in."
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "Superdou",
+      "Platform": "PC",
+      "Game Size": "497.4 MB",
+      "Released By": "0xdeadc0de",
+      "Version": "Build 27046512"
+    },
+    "size": "497.4 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/z6qcunnwwebv",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Obey Me! Sinner’s Choice: Lucifer",
+    "url": "https://steamrip.com/obey-me-sinners-choice-lucifer-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4444800/c751fa63edbfd3734194ad5ad61416921f7cc527/ss_c751fa63edbfd3734194ad5ad61416921f7cc527.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4444800/f9abfbae0f894eb2158dd506a27b926bee5d298d/ss_f9abfbae0f894eb2158dd506a27b926bee5d298d.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Microsoft Windows 11",
+      "Processor": "Intel Core i3-10100Y / AMD Ryzen 3 3250U or above",
+      "Memory": "4 GB RAM",
+      "Graphics": "Intel HD Graphics 615 / NVIDIA GeForce GT 1030 / AMD Radeon Pro 555 or above",
+      "DirectX": "Version 11",
+      "Sound Card": "A sound card supporting DirectSound is required.",
+      "Additional Notes": "A pointing device is required."
+    },
+    "game_info": {
+      "Genre": "Adventure",
+      "Developer": "Frontwing",
+      "Platform": "PC",
+      "Game Size": "3.3 GB",
+      "Released By": "Tenoke + CSF",
+      "Version": "Build 26745377"
+    },
+    "size": "3.3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/63t0zrq7gwa2",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "PC Store Together",
+    "url": "https://steamrip.com/pc-store-together-free-download/",
+    "description": "You and your friends pooled everything you had, signed the lease on an empty unit and hung a sign in the window. Bare shelves, one workbench , just enough cash to fill a single order. Build it. Fix it. Sell it. Try not to argue over who’s stuck on the register. SCRAPSCRAP\n\nEvery build is done by hand. Mount the CPU , seat the RAM, screw in the motherboard, close the panel and pray it posts.\n\nCustomers drag in machines that “just stopped working.” No error message. No details. Sometimes no side panel.",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://steamrip.com/wp-content/uploads/2026/12/pc-store-together-steamrip.jpg",
+      "https://steamrip.com/wp-content/uploads/2026/12/pc-store-together-screenshots-steamrip.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 (64-bit)",
+      "Processor": "Intel Core i5 @ 2.5 GHz or equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1060 or AMD Radeon RX 6600 XT",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Indie",
+      "Developer": "Sykes Games, Nightmare Studios",
+      "Platform": "PC",
+      "Game Size": "1.8 GB",
+      "Released By": "0xdeadc0de (OFME)",
+      "Version": "Build 27149238 | Full Version"
+    },
+    "size": "1.8 GB",
+    "languages": "ENG",
+    "bzzhr_url": null,
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Playrooms",
+    "url": "https://steamrip.com/playrooms-free-download/",
+    "description": "Thousands of balls lie scattered across the Playrooms. Someone should put them back, and there’s no one else here. Almost no one. You don’t know how long you’ve been working here, but you know what needs doing: over 200,000 balls are scattered everywhere, and you bring them back to their ball pits. Nobody told you why. Your Job Collect the balls. Bring them back. Fill the ball pits. Full ball pits unlock new abilities, and collected balls are your currency. Eventually you’ll have enough for the key to the next area. The work stays the same, only the room changes. Tiles, water, endless corridors, a hallway with more doors than it should have. Tools The more balls you collect, the more equipment you can afford. A scoop or a flashlight. Everything you need to keep working. Observe Working Hours When your shift is over, the lights start to go out one by one. Then there is only one thing that matters: stay in the light! Because you don’t want to find out what is waiting for you in the darkness. Flexible Working Arrangements No fear at all, the way it’s meant to be, or no second chances? You decide how dangerous your job gets.",
+    "cover_image": "https://i5.imageban.ru/out/2026/11/09/0a7f3d1b4657092bd439c141f7be45fc.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/playrooms/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/playrooms/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/playrooms/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/playrooms/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/playrooms/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/playrooms/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/playrooms/screenshots/",
+      "http://s01.riotpixels.net/data/de/e9/dee9e531-df72-408d-88e9-bd85007c3aec.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/41/49/41490c00-d7e7-4d5f-9069-838a8f1620cd.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e7/0e/e70edcbc-f271-4ff9-a261-947374340147.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8f/f2/8ff2ced9-0a50-4642-b9ef-a4e3f1a40a3d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/68/a2/68a251da-cb9d-4439-9bdf-c886b6a35601.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c7/47/c7473fb8-022a-4d59-b270-b28a2e4e9490.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-7600K or AMD Ryzen 5 1600",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GTX 1060 (6GB) or AMD RX 580",
+      "DirectX": "Version 11",
+      "Storage": "10 GB available space",
+      "Sound Card": "Standard"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "Two Pixels UG",
+      "Platform": "PC",
+      "Game Size": "3.1 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27049430"
+    },
+    "size": "3.1 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/jy8wn257raue",
+    "fitgirl_url": "https://fitgirl-repacks.site/playrooms/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Incremental game",
+      "Physics-based",
+      "First-person",
+      "3D"
+    ],
+    "company": "Two Pixels",
+    "updates": [],
+    "video": "https://video.fastly.steamstatic.com/store_trailers/5037510/1475658131/4f716ba4a762f246025859e071bd6a4d07df2f6b/1791026485/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "SCRAPSCRAP",
+    "url": "https://steamrip.com/scrapscrap-free-download/",
+    "description": "The humans left the planet long ago, and they left their mountains of trash behind. A lone robot is switched on with a single job: clean it all up. Dumpster Gang\n\nSMASH THE JUNK Burned-out cars, rusted tanks, old stoves, dead computers , TVs that will never turn on again. Everything runs on real physics and everything breaks.\n\nBUILD YOUR TRASH TOWER Feed scrap to the press, crush it into trash blocks , and stack them on the Power Press. Every block grows your tower and gives you materials for upgrades. The taller it gets, the cleaner the world below it.\n\nUPGRADE EVERYTHING From carry capacity and scrap strength to blasting waves of pure kinetic energy, controlling a scrapyard heavy duty magnet, and putting together an entire army of scrapping robot workers. There are over 100 upgrades for you to find and unlock in SCRAPSCRAP.",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://steamrip.com/wp-content/uploads/2026/12/scrapscrap-steamrip.jpg",
+      "https://steamrip.com/wp-content/uploads/2026/12/scrapscrap-screenshots-steamrip.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "6-core / 12-thread CPU, Intel Core i5-10400 or AMD Ryzen 5 3600",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5600 XT (6 GB VRAM)",
+      "DirectX": "Version 11",
+      "Storage": "4 GB available space"
+    },
+    "game_info": {
+      "Genre": "Simulation",
+      "Developer": "Maison Bap",
+      "Platform": "PC",
+      "Game Size": "1.4 GB",
+      "Released By": "Mr_GOLDBERG emu",
+      "Version": "Build 27073457 | Full Version"
+    },
+    "size": "1.4 GB",
+    "languages": "ENG",
+    "bzzhr_url": null,
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Trees Hate You",
+    "url": "https://steamrip.com/trees-hate-you-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/3611b8b8d4e9fc790533bd8d4af810698746fd3e/ss_3611b8b8d4e9fc790533bd8d4af810698746fd3e.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/d2652316666ef7af27029edda84a6edfafccee9c/ss_d2652316666ef7af27029edda84a6edfafccee9c.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 or Higher",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "Tykenn",
+      "Platform": "PC",
+      "Game Size": "1024 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27110753"
+    },
+    "size": "1024 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/9yosza65sqb9",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Winx Club – Moonlight Quest",
+    "url": "https://steamrip.com/winx-club-moonlight-quest-free-download/",
+    "description": "SPREAD YOUR WINGS AND ENTER THE MAGIC DIMENSION! Fly into a brand-new adventure in the Winx Club universe! Play as Bloom and dive into a magical world inspired by the series, full of iconic locations, mysteries, and secrets to discover.TRANSFORM. TAKE FLIGHT. EXPLORE. Transform at will, spread your wings, and fly freely across the open world. Rediscover iconic locations from the series, such as Alfea, Cloud Tower, Red Fountain, and Magix City. On the ground and in the air, search for the secrets of the Magic Dimension. EXPERIENCE AN ALL-NEW WINX STORY The spectacular Festival of the 100 Moons was meant to be an unforgettable celebration… until everything goes wrong. A mysterious threat looms over the Magic Dimension. Explore the world, master your magical powers, fight epic battles, and reunite with iconic Winx Club characters in an adventure created especially for the game. TAKE ON 32 CHALLENGES WITH YOUR FAVORITE CHARACTERS Extend the adventure beyond the main quest with 32 challenges across 4 game modes to enjoy with family and friends. Unlock up to 24 playable characters from the Winx Club universe and play as your favorite heroines and heroes in a host of magical challenges. The Magic Dimension awaits. Transform, take flight, and write a brand-new Winx adventure!",
+    "cover_image": "https://i3.imageban.ru/out/2026/12/04/c7e7e623eb13f2235c8975257a172576.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/winx-club-moonlight-quest/screenshots/",
+      "http://s01.riotpixels.net/data/16/0f/160fdc74-938e-4bf3-b2eb-ed3437cee78a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0e/cf/0ecf37df-ab6b-4dc9-a456-9aa129a1a5ea.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/de/69/de69a7fb-a90c-4294-99bb-f64991fa395c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a5/5a/a55a4802-5af4-49e6-85c1-157f38740f0f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/83/55/835504e7-b20d-45f9-bf92-04f3e7cabea9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/73/c9/73c98e0a-6640-4b18-85df-20d42ecb1cb6.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "5th-gen Intel Core i5 or equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "GTX 1060 or equivalent",
+      "DirectX": "Version 11",
+      "Storage": "8 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Casual",
+      "Developer": "Balio Studio",
+      "Platform": "PC",
+      "Game Size": "3.1 GB",
+      "Released By": "Rune + CSF",
+      "Version": "Build 27148797"
+    },
+    "size": "3.1 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/27hwre07xkdj",
+    "fitgirl_url": "https://fitgirl-repacks.site/winx-club-moonlight-quest/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Open world",
+      "Third-person",
+      "3D"
+    ],
+    "company": "Balio Studio",
+    "updates": [],
+    "video": "https://video.fastly.steamstatic.com/store_trailers/5189950/510408646/8b1197cae69131a64bca99470cc7e09e4c6956a9/1794834353/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   }
 ]
