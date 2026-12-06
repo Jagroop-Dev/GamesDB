@@ -151725,11 +151725,22 @@
   {
     "title": "Rayman Legends",
     "url": "https://steamrip.com/rayman-legends-free-download-w1/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Embark on a bold reimagining of the acclaimed platformer, filled with new content and narrative twists. When a shadowy villain spreads corruption across the Glade of Dreams, journey through its charming worlds solo or in up to 4‑player couch co‑op in a fast‑paced, side‑scrolling adventure where every stumble and surprise adds to the delightful chaos. Leap, glide, and punch your way through worlds bursting with charm and delightful surprises. Craving a change of pace? Dive into unforgettable musical stages, where every move must sync with the beat for a rhythm‑powered thrill. Immerse yourself in a world brimming with life, reimagined with stunning visuals. A rich selection of iconic levels returns alongside a mysterious sixth realm and 4 new musical stages. Saddle up for epic dragon rides and test your skills in the Cave of Trials. Join Rayman and his friends on their most ambitious adventure yet, facing a new foe stirring trouble from the underworld. Voiced cinematics and an expanded soundtrack by Christophe Héral and Grant Kirkhope bring the journey to life, blending original themes with new compositions. Play the entire adventure in up to 4-player couch co-op, racing for Lums or knocking each other off to claim every last Teensy. Kung Foot also returns with improved controls, power-ups, and customizable rules for hours of frantic competition. (Re)discover the platforming classic, now featuring 4K visuals, new collectibles and rewards, plus a range of quality-of-life improvements.",
+    "cover_image": "https://i129.fastpic.org/big/2026/1205/3b/4a1abec1bf8e1adc4706905cd9c9b73b.jpg",
     "screenshots": [
-      "https://steamrip.com/wp-content/uploads/2022/01/rayman-legends-steamrip.jpg",
-      "https://steamrip.com/wp-content/uploads/2022/01/rayman-legends-screenshots-steamrip.jpg"
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/rayman-legends-retold/screenshots/",
+      "http://s01.riotpixels.net/data/91/81/91814bb9-c2d1-4eea-bfba-2f04fec66848.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7f/f2/7ff20229-6ded-4a8c-950c-670f4d0d0a5f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6f/2b/6f2b2d8f-fd74-4b30-8722-fa7033ce7b54.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a8/50/a850b569-318a-4872-9764-ea637f9782c5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2f/d4/2fd4ce00-0e0e-4d07-bf3d-da6bfc7426b8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3b/38/3b38845a-35ef-49ff-bad2-6afe56d254df.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS": "Windows XP SP3 or Windows Vista SP2 or Windows 7 SP1 or Windows 8 (both 32/64bit versions)",
@@ -151749,15 +151760,20 @@
     "size": "3.9 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/12v9hvvsxsfb",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/rayman-legends-retold/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Arcade",
+      "Jump and run",
+      "Side",
+      "3D"
+    ],
+    "company": "Ubisoft Entertainment, Ubisoft Milan, Ubisoft Montpellier",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/4084710/1226596384/e4387b95fba43eacd20bfb567d6e94d73b96ca98/1796121886/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Rayman Origins",
@@ -249332,11 +249348,22 @@
   {
     "title": "After the Wane",
     "url": "https://steamrip.com/after-the-wane-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "The new interactive graphic novel by the creators of Along the Edge and Across the Grooves . When Lena arrives in the capital, her objectives are clear: to take her place in the ruthless world of dance and to understand why her mother, also a dancer, abandoned her at birth. However, her arrival pitches her into a rivalry between two opposing worlds: on one side, Deborah and her elitist dance company entrenched within a theater with an uncanny atmosphere. On the other, Fernand, an enigmatic figure who watches over the fiercely independent local scene. As Lena digs into the silence around her heritage, cracks begin to form in her reality. Coincidences become troubling, the strange becomes a part of daily life… and on the top of everything, there’s this voice. A presence lodged in her mind, that only Lena can hear. A presence that’s no longer content to simply observe. In After the Wane , each dialog offers choices that redefine Lena’s trajectory, her personality, and even the nature of her story itself: Three paths, three realities : submit to the ferocious discipline of a prestigious dance company, find your tribe in the heart of a wholesome collective, or follow your own path by diving into the occult. Cooperate with or resist the mysterious voice : is this presence in Lena’s mind a protective ally, a buried secret, or an ancient and dangerous entity? The way you interact with them will change your perspective on the plot. Love, passion, and sacrifice : between the pressure of auditions, fragile friendships, and several possible romantic interests, everything has a price. Will you sacrifice your loved ones on the altar of your art or will you let your feelings redefine your priorities? A story with deep branching paths : with multiple narrative routes and radically different endings, one game won’t be enough to reveal all the mysteries of the story. Try again to unlock all the achievements and see all the endings of the game. The art of rotoscoping : feel the physical and emotional intensity of the choreographies thanks to animated scenes, entirely drawn frame by frame. A comic book that comes alive : dive into hundreds of original illustrations, painted without any generative AI prompt, where every setting and every character expression tells a story. An ever-evolving orchestral soundtrack : composed and recorded specially for the game with real instruments, the music reacts dynamically to your decisions.",
+    "cover_image": "https://i8.imageban.ru/out/2026/12/05/3f7a1ccb7496415b076dbfbf07d957c2.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2742720/c4060565d1f698d05c4968fa8ea3d7d441e09870/ss_c4060565d1f698d05c4968fa8ea3d7d441e09870.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2742720/d9b67de9867a349a18998ca515c88877fd5298ad/ss_d9b67de9867a349a18998ca515c88877fd5298ad.1920x1080.jpg"
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/after-the-wane/screenshots/",
+      "http://s01.riotpixels.net/data/5b/fe/5bfe6c31-1079-4c6d-9ea3-36c122ce7a61.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/14/08/14087a0d-848e-41bf-ad31-9fe9dd1d3815.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6e/a3/6ea3372c-7435-49d0-bfe9-d3e8690104ff.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e6/06/e606ca2a-3353-4ee4-87e3-a4355e5bb951.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/22/f6/22f6baeb-214c-461c-810f-fdd2a83cdac4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/77/3f/773f3f4a-7e4f-4db3-959f-421c1e51f6c5.jpg.240p.jpg"
     ],
     "system_requirements": {
       "notes": "Requires a 64-bit processor and operating system",
@@ -249357,15 +249384,19 @@
     "size": "2.4 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/w5xscb2oismr",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/after-the-wane/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Adventure",
+      "Side",
+      "2D"
+    ],
+    "company": "Nova-Box",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2742720/1127502846/5ef82c052b036588e9748aa153ebb83d93a23399/1793957294/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Hazard Levels",
@@ -251475,6 +251506,784 @@
     "company": "Balio Studio",
     "updates": [],
     "video": "https://video.fastly.steamstatic.com/store_trailers/5189950/510408646/8b1197cae69131a64bca99470cc7e09e4c6956a9/1794834353/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Aeterna Lucis",
+    "url": "https://steamrip.com/aeterna-lucis-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710920/333407ff1f52a560ea3ff050eafe18c0b330cf21/ss_333407ff1f52a560ea3ff050eafe18c0b330cf21.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2710920/527f1ad53b4e6a7f5ca219a719a450a65af17431/ss_527f1ad53b4e6a7f5ca219a719a450a65af17431.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel i5-7400 | AMD Ryzen 3 3200G",
+      "Memory": "8 GB RAM",
+      "Graphics": "Nvidia GTX 750 | AMD Radeon HD 7770",
+      "DirectX": "Version 11",
+      "Storage": "10 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie, RPG",
+      "Developer": "Aeternum Game Studios S.L",
+      "Platform": "PC",
+      "Game Size": "4.7 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27142500"
+    },
+    "size": "4.7 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/z5daq3mz2yc4",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Autobahn Police Simulator 4",
+    "url": "https://steamrip.com/autobahn-police-simulator-4-free-download/",
+    "description": "Start your even more exciting career as law enforcer on Europe’s fastest road now with the successor to the popular Autobahn Police Simulator. For the first time in Autobahn Police Simulator 2 you can use the Character Creator to customize your own in-game character’s head, body and even clothing to your liking. Your adventure begins right in the police station where colleagues are present, too. Over the course of the game you can further develop the station and gain access to new opportunities and missions this way. Take on varied, randomly selected missions, e.g. car chases at high speeds, careful escorts or accident securing and traffic checks. By successfully completing these operations you move up in rank. Besides the free game, Autobahn Police Simulator 2 now also tells an elaborate, spectacular story in 20 missions that are broken up by cut scenes. All missions, either in the free game or in the story, are extensively voiced to convey a realistic and thrilling experience. To take on all these operations, your fleet consists of a radio patrol car and a civil car as well as, for the first time, a police van. They all feature an LED matrix and realistic siren signals that change based on the type of mission. Step by step, you can unlock new upgrades for the station, vehicles, equipment, and your skills via the tech tree. As a highlight waiting at the end of the tree there is a police helicopter which from there on supports you during missions (passively) and while chasing offenders. With its numerous Open World features, Autobahn Police Simulator 2 offers a long-term varied gameplay that goes beyond a mere simulation.",
+    "cover_image": "http://i101.fastpic.ru/big/2017/1208/67/ad21515d50ba34209240fd9c4d3b7c67.jpg",
+    "screenshots": [
+      "http://en.riotpixels.com/games/autobahn-police-simulator-2/screenshots/12/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/autobahn-police-simulator-2/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/autobahn-police-simulator-2/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/autobahn-police-simulator-2/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/autobahn-police-simulator-2/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/autobahn-police-simulator-2/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/07/51/0751abf7-311c-46fc-a37f-7f84544e5d6d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/db/62/db6284d9-5ba1-4147-afa2-fea32f647cf1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/68/cb/68cb7059-0146-4f88-b1ff-3ad94d452372.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/22/d0/22d00349-e642-4052-a176-76b63426a02f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4b/55/4b55dd0c-41e3-4b0d-84d9-2e740d440b63.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6c/cd/6ccd8ca2-a026-4bd6-acc3-d2064b3e2563.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 11",
+      "Processor": "Intel Core i5-12400 or AMD Ryzen 5 3600 or equivalent",
+      "Memory": "16 GB RAM",
+      "Graphics": "RTX 2060 or Radeon RX 5600XT or equivalent",
+      "DirectX": "Version 12",
+      "Storage": "27 GB available space",
+      "Sound Card": "integrated or dedicated compatible soundcard",
+      "Additional Notes": "System Requirements might change during further Development. Installation on an SSD recommended"
+    },
+    "game_info": {
+      "Genre": "Action, Simulation",
+      "Developer": "Z-Software",
+      "Platform": "PC",
+      "Game Size": "32.8 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27124070"
+    },
+    "size": "32.8 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/tq5adhidmwx1",
+    "fitgirl_url": "https://fitgirl-repacks.site/autobahn-police-simulator-2/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Driving",
+      "Simulation",
+      "3D"
+    ],
+    "company": "Z-Software, Aerosoft",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Book Nook",
+    "url": "https://steamrip.com/book-nook-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/ab54d5f51dd78efdd4c95e4df47dd9235da847f0/ss_ab54d5f51dd78efdd4c95e4df47dd9235da847f0.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/782511a6a59b1cecfaf1fbccb9f2711c51c760ec/ss_782511a6a59b1cecfaf1fbccb9f2711c51c760ec.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i3 2.00GHz | AMD Ryzen 5 1400",
+      "Memory": "4 MB RAM",
+      "Graphics": "Nvidia GeForce GTX 660 AMD Radeon HD 7870",
+      "Storage": "3 MB available space"
+    },
+    "game_info": {
+      "Genre": "Casual",
+      "Developer": "Malapata Studio",
+      "Platform": "PC",
+      "Game Size": "2 GB",
+      "Released By": "TENOKE",
+      "Version": "Build 27058625"
+    },
+    "size": "2 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/vs2947ypj9rt",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Booster Pack Heroes",
+    "url": "https://steamrip.com/booster-pack-heroes-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4618570/5bf56ae8b1a416255fbce2af92868fd29bcf29c2/ss_5bf56ae8b1a416255fbce2af92868fd29bcf29c2.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4618570/f6ff6faaad69d454781a4190cf476f652c74597a/ss_f6ff6faaad69d454781a4190cf476f652c74597a.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10, 11",
+      "Processor": "Dual-core @ 2.0 Ghz",
+      "Graphics": "Any graphics card"
+    },
+    "game_info": {
+      "Genre": "Casual, Strategy",
+      "Developer": "zup",
+      "Platform": "PC",
+      "Game Size": "227.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27117304"
+    },
+    "size": "227.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/65ox2mz8fx17",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Dinghai: The Ocean Pillar",
+    "url": "https://steamrip.com/dinghai-the-ocean-pillar-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4542740/70e4f719c133f28d33ad34155e73101e1c8c9bde/ss_70e4f719c133f28d33ad34155e73101e1c8c9bde.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4542740/ee0c454476b586f080dcf0f53b8fe9b2f24be83a/ss_ee0c454476b586f080dcf0f53b8fe9b2f24be83a.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 11",
+      "Processor": "AMD Ryzen 3 3100 or Intel Core i3-10100",
+      "Memory": "16 GB RAM",
+      "Graphics": "AMD Radeon 780M / NVIDIA GTX 1050Ti or GTX 1650",
+      "Additional Notes": "SSD Recommended"
+    },
+    "game_info": {
+      "Genre": "Action, RPG",
+      "Developer": "Justdan",
+      "Platform": "PC",
+      "Game Size": "13.6 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27137604"
+    },
+    "size": "13.6 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/p4npzw3a6a20",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "ForgeTax",
+    "url": "https://steamrip.com/forgetax-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5245810/37917d07539766477d757cc398d83af6dbd24fc2/ss_37917d07539766477d757cc398d83af6dbd24fc2.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5245810/00bf9f73a1b58b2168dd267e22b7039daf008a69/ss_00bf9f73a1b58b2168dd267e22b7039daf008a69.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-6600 / AMD Ryzen 3 1200",
+      "Memory": "8 GB RAM",
+      "Graphics": "GTX 960 / Radeon RX 560",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space",
+      "Additional Notes": "Requires a 64-bit processor and operating system"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation, Strategy",
+      "Developer": "GraveYardDev",
+      "Platform": "PC",
+      "Game Size": "268.3 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26767279"
+    },
+    "size": "268.3 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/maatnjzqsp1i",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Car Flipper",
+    "url": "https://steamrip.com/car-flipper-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5343400/4b54067369fc24bc52f47336a3525440a28d7b7e/ss_4b54067369fc24bc52f47336a3525440a28d7b7e.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5343400/8a2a51f246b7990900142d73312493dda7017b02/ss_8a2a51f246b7990900142d73312493dda7017b02.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit or Windows 11 64-bit",
+      "Processor": "Intel Core i5-8400 or AMD Ryzen 5 2600",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1060 (6 GB) or AMD Radeon RX 580 (8 GB)",
+      "DirectX": "Version 12",
+      "Storage": "25 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation, Early Access",
+      "Developer": "Dynyx Interactive Inc",
+      "Platform": "PC",
+      "Game Size": "12.1 GB",
+      "Released By": "Unsteam + CSF",
+      "Version": "Build 27099800"
+    },
+    "size": "12.1 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/fzpoi8skf2q2",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "I See Red",
+    "url": "https://steamrip.com/i-see-red-free-download/",
+    "description": "A Frantic Twin-Stick Shooter that Embraces Destruction: I See Red offers a frantic gaming experience, allowing you to wreak utter havoc and bring entire ships to their knees. Everything you can interact with, you can destroy. Every cover and detail can explode into a thousand pieces. Use this to your advantage and expose your enemies. You can also brutally execute your foes with your own, bare hands. A Never-Ending Roguelite Journey: Fight your way through the entire galaxy, invading spaceships manned by Humans, Robots or Aliens, each with their own weaponry, augments and more. Every time you begin a new playthrough, you will be able to complete challenges to experience new unexplored paths, more powerful skills, fearless enemies you’ve never seen before, the most incredible abilities and more. Make your runs more diverse every time you start anew and find innovative ways of completing your quest for vengeance! A Story of Vengeance, Violence and Pain: You’re an outlaw traveling through space, infinite and black, in search of the person who subjected you to such unspeakable pain. In fact, you’re so focused on your quest that you stopped paying attention to anything else, making your surroundings look muted. In return, however, your targets now appear all the clearer to you, constantly glowing in RED. Corrupted on the inside, you’re hell-bent on finding out what they did to make you this way. Game Features Adapt your strategies to your opponents and develop a destructive fighting style. Experience fast-paced gunfights, destructible cover and a variety of deadly weapon types. Unleash your fury and use your grappling hook to put an abrupt end to your enemies. Make use of the numerous passive skills which turn every playthrough into a unique experience. Return after your death as a clone, grow stronger each time and bring doom upon your tormentors. The game’s unique look always allows you to see everything important at a glance and draws you into dark spaceship levels.",
+    "cover_image": "https://i4.imageban.ru/out/2022/10/27/35238d0d6b0dfc803402266149f20384.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/i-see-red/screenshots/18/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/i-see-red/screenshots/14/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/i-see-red/screenshots/13/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/i-see-red/screenshots/11/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/i-see-red/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/i-see-red/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/07/33/0733a2b9-931c-4044-a42b-4680f086cac2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/40/f5/40f53786-914d-46fe-85be-8fa67a8dc0d3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c4/2c/c42cb771-328b-46f8-880c-4e6e0728c0a1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/de/63/de6320db-5d0e-46d6-977f-915f74ec9070.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1b/2d/1b2de117-19eb-493b-8606-4e7ae5f1cb15.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/71/97/7197b6b0-64b1-48c0-9e98-44d31a1ff248.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 / 11",
+      "Processor": "Intel Core i3 / AMD FX 8320",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GTX 960 / AMD RX 550",
+      "DirectX": "Version 12",
+      "Storage": "13 GB available space",
+      "Sound Card": "If you can hear metal in the trailer above, then you are good to go."
+    },
+    "game_info": {
+      "Genre": "Action, Indie",
+      "Developer": "Whiteboard Games",
+      "Platform": "PC",
+      "Game Size": "4.4 GB",
+      "Released By": "Razor1911",
+      "Version": "Build 17686330"
+    },
+    "size": "4.4 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/36dcvz8c5p58",
+    "fitgirl_url": "https://fitgirl-repacks.site/i-see-red/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Shooter",
+      "Top-down",
+      "3D"
+    ],
+    "company": "Whiteboard Games, Gameforge 4D GmbH",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "GroundInFlames",
+    "url": "https://steamrip.com/groundinflames-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5211290/2a8c26b78ace41fc3869b49ec040b5f8c9a22aa7/ss_2a8c26b78ace41fc3869b49ec040b5f8c9a22aa7.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5211290/241d3ea5a733837466b527fdf8bd4e412d6004bc/ss_241d3ea5a733837466b527fdf8bd4e412d6004bc.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "i3-8100",
+      "Memory": "6 GB RAM",
+      "Graphics": "With support Vulkan 1.0 / D3D12, 2 ГБ video memory — GTX 1050 / RX 560 / Iris Xe",
+      "Storage": "4 GB available space"
+    },
+    "game_info": {
+      "Genre": "Strategy, Early Access",
+      "Developer": "VasyliyBritva",
+      "Platform": "PC",
+      "Game Size": "1.1 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26795347"
+    },
+    "size": "1.1 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/mbinm81t60ip",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "JOHN GLEEP",
+    "url": "https://steamrip.com/john-gleep-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4739500/e3b894c3e8b12d51744c0727f23874ba0e217811/ss_e3b894c3e8b12d51744c0727f23874ba0e217811.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4739500/c84ae2133f83788aafad27f141d22b5e27ec28b0/ss_c84ae2133f83788aafad27f141d22b5e27ec28b0.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GTX 1060 6GB / AMD Radeon RX 580 8GB",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Strategy",
+      "Developer": "monthbug",
+      "Platform": "PC",
+      "Game Size": "493.6 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27067073"
+    },
+    "size": "493.6 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/rbtqsaovt0bs",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "STEP THEATER",
+    "url": "https://steamrip.com/step-theater-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264410/462455412b9128710075e4b0a211df10aa7c8335/ss_462455412b9128710075e4b0a211df10aa7c8335.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4264410/c3d8f1a1230235dfb83a690c087028895fc5a644/ss_c3d8f1a1230235dfb83a690c087028895fc5a644.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 (64-bit)",
+      "Processor": "Intel Core i3-6100AMD FX-6300",
+      "Memory": "4 GB RAM",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space",
+      "Additional Notes": "Use of a wired controller is recommended"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie",
+      "Developer": "Pixel Smile",
+      "Platform": "PC",
+      "Game Size": "1.3 GB",
+      "Released By": "TENOKE",
+      "Version": "Build 27123879"
+    },
+    "size": "1.3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/1sm12bngndih",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Obenseuer",
+    "url": "https://steamrip.com/obenseuer-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/951240/ss_ed9954fd434876b7824267a1a67081612be7bdbb.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/951240/ss_a4e5ef16080702e9eb1b1ce88d41b27490a3f2a2.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows 7",
+      "Processor": "Double core 3.0Ghz or higher",
+      "Memory": "4 GB RAM",
+      "Graphics": "GTX 650/GTX 550ti/HD 5770",
+      "DirectX": "Version 10",
+      "Storage": "5 GB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, RPG, Early Access",
+      "Developer": "Loiste Interactive",
+      "Platform": "PC",
+      "Game Size": "3.9 GB",
+      "Released By": "Goldberg + Owla CSF",
+      "Version": "Build 26404221"
+    },
+    "size": "3.9 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/z32bhudserfg",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "The Journey Home",
+    "url": "https://steamrip.com/the-journey-home-free-download/",
+    "description": "Explore the ancient, mysterious world of Journey as you soar above ruins and glide across sands to discover its secrets. Play alone or in the company of a fellow traveler and explore its vast world together. Featuring stunning visuals and a Grammy-nominated musical score, Journey delivers a breathtaking experience like no other.",
+    "cover_image": "https://i106.fastpic.ru/big/2019/0608/53/09760cef00da1235251d69160e482a53.png",
+    "screenshots": [
+      "http://en.riotpixels.com/games/journey/screenshots/130/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/journey/screenshots/129/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/journey/screenshots/128/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/journey/screenshots/121/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/journey/screenshots/119/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/journey/screenshots/108/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/8f/f4/8ff4f78b-7cae-4758-8c9b-1fd74c8f108f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/23/1a/231a76e3-215a-43c6-a5c5-5f40126e00ec.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/fc/53/fc537df0-7ebe-436b-8cbb-c3f7ae10909a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e2/94/e294204b-9aef-4c31-84d6-a76bc3790e74.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d7/20/d720304e-c09b-4465-9293-84ce743ea211.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/dd/86/dd864b68-51e3-4cbd-8e60-d08270073acb.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "Intel i5",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVidia RTX 3060",
+      "Storage": "11 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "Joey’s Entertainment",
+      "Platform": "PC",
+      "Game Size": "10.7 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27120133"
+    },
+    "size": "10.7 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/a74dn5qwmuy2",
+    "fitgirl_url": "https://fitgirl-repacks.site/journey/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Arcade",
+      "Platform adventure",
+      "Third-person",
+      "3D"
+    ],
+    "company": "thatgamecompany, Annapurna Interactive",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Trafficity",
+    "url": "https://steamrip.com/trafficity-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185750/bc68bdb21b655d30bbfec9a6b13475a32332a622/ss_bc68bdb21b655d30bbfec9a6b13475a32332a622.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185750/399dbde7dc8d0b8ec452be05029bb64b79027be3/ss_399dbde7dc8d0b8ec452be05029bb64b79027be3.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "4-core 2GHz CPU",
+      "Memory": "4 GB RAM",
+      "Graphics": "Dedicated graphics with at least 2GB VRAM",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, Simulation",
+      "Developer": "Onramp Games",
+      "Platform": "PC",
+      "Game Size": "325 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27016132"
+    },
+    "size": "325 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/51mjpnc92nzn",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Waltz and Jam",
+    "url": "https://steamrip.com/waltz-and-jam-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/8d799a84d09504815a4853cbdb329b8c3a32a2de/ss_8d799a84d09504815a4853cbdb329b8c3a32a2de.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/0012a88a24f2c250d52d1842428ebc3e94d9e497/ss_0012a88a24f2c250d52d1842428ebc3e94d9e497.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10/11",
+      "Processor": "Intel Core i5-6500, Ryzen 3 1200",
+      "Memory": "8 GB RAM",
+      "Graphics": "GTX 1050, RX 560",
+      "Storage": "7 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Casual",
+      "Developer": "Flyway Games, Inc.",
+      "Platform": "PC",
+      "Game Size": "4.6 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27083693"
+    },
+    "size": "4.6 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/8fqv2bqoju5f",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Who’s Cheating?",
+    "url": "https://steamrip.com/whos-cheating-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5127370/4f01c567a63a7d8cf3a2ba10e7e624866f2dcbb4/ss_4f01c567a63a7d8cf3a2ba10e7e624866f2dcbb4.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5127370/7b94bf6ffc12ad86e9e4e25c0154e55975050041/ss_7b94bf6ffc12ad86e9e4e25c0154e55975050041.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-6600K / AMD Ryzen 5 1600",
+      "Memory": "16 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1050 Ti 4GB / AMD Radeon RX 570 4GB",
+      "DirectX": "Version 11",
+      "Network": "Broadband Internet connection",
+      "Storage": "6 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Casual, Indie",
+      "Developer": "LumenLabs",
+      "Platform": "PC",
+      "Game Size": "1023.9 MB",
+      "Released By": "OFME + CSF",
+      "Version": "Build 26835747"
+    },
+    "size": "1023.9 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/yj2ryai9hyny",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Transience",
+    "url": "https://steamrip.com/transience-free-download/",
+    "description": "In Transience , you become the hunter – an Accountant . Armed with the latest weaponry and tech, your job is to keep the books balanced… By any means necessary. Only this time, you are the intended target . Game Features Single-Player Campaign – A story told through the lens of Eli Reed, an accountant-for-hire who ends up on the wrong side of the gun. Redlisted and on the run, you must uncover the mystery of who placed the bounty and why. Utilize near-future weaponry to take out your enemies as you take steps to clear your name. Heavily inspired by gritty narratives we played growing up, the story unfolds in a way that keeps you at the edge of your seat. 9 missions spread out over 9 incredible hand-crafted environments, telling the story of one mans journey out of Transience. Tactical Stealth Action – Inspired by many tactical games from back in the day, we aimed to combine the maneuverability and fluidity of a Third Person Stealth game, with the slower pacing of a First Person Shooter. Become the spectre in the walls, the shadow picking off survivors one by one. Sometimes staying out of sight is only one way to complete the objective. Sometimes a more active and aggressive hand is required. Transience offers the player a ton of ways to approach objectives, from Stalking in the shadows, Running and Gunning down corridors or a blend of both. Utilize an arsenal of customizable weaponry to make your enemies fear your presence. You are the accountant. Deep Weapon Customization – Powered by NWS (New World Systems) this industry-wide standard has allowed weapons manufacturers to interchange attachments and core parts at will. Take an SMG and turn it into an Assault Rifle or take an Assault Rifle and modify it into a DMR. Throughout the story, you will find attachments and weapons via stashes found around the environments that allow you to build and customize weapons on the fly. With 13 base weapons to discover throughout the campaign, NWS makes your survival odds that much easier. A Whole New World – Take on the city of New Houston in the year 2056. Peace has been torn apart by a sudden conflict overseas, resulting in war-time prosperity. Government contracts are king, and advancement at any cost for the war effort drives industry in America. Corporations have gained so much influence from the new status quo that they have become the de facto law of the land. Currency is shifting towards digital under the government’s nose, funded by the innovative new technologies in their most dangerous forms being researched and shipped out to the war. Propaganda insists that the scraps of progress trickle down to the citizens, a half-truth. Access the advanced technology of corporate influence, from shrinking forms of medical tech to quieter suppressors and magnetic subway lines, the city is full of gadgets to use and weaknesses to exploit. NNCG “Eclipse” Suit – Developed by NOVASKIN – This Nitro-capsule Gilded Undersuit was initially built for the war efforts overseas. The suit provided the wearer with solid kevlar-superior protection for quick engagements, featuring lightweight armor panels attached to a thin form-fitting undersuit. Powered by N-caps, this low-energy-consumption equipment is one of several premier front-line suit designs in existence today, always outperforming its competition by a country mile. The secret is in the underlying layer of specially developed Non-Newtonian Colloid that temporarily provides the wearer with reactive armor. Hardly anything can pierce this extremely effective protection whilst it’s active. This suit will also give you access to a number of gadgets to help you along your journey: from a distraction tool, to a Flash Pulse for blinding enemies. And, of course, Night Vision.",
+    "cover_image": "https://i7.imageban.ru/out/2025/12/07/752741b09379f232360effd4f87bced4.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/transience/screenshots/17/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/transience/screenshots/13/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/transience/screenshots/12/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/transience/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/transience/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/transience/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/transience/screenshots/",
+      "http://s01.riotpixels.net/data/58/09/58094897-2602-47d4-98e1-13b9b1f8532b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ef/91/ef915772-faae-42cd-8e21-3d53ba9730a2.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/34/dc/34dc4a65-7030-463b-9b17-28ecd540609a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4f/27/4f27c441-6646-47b4-98b4-e8d01dbef66c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d6/13/d6138a06-e24d-4f73-9454-43cfec0bd65c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3c/fb/3cfb5a3e-3df3-4466-bca6-7603ef42f23a.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64 bit",
+      "Processor": "Intel Core i5-8400 or AMD Ryzen 3 3300X",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GTX 1060 or AMD RX 580",
+      "DirectX": "Version 11",
+      "Storage": "30 GB available space",
+      "Additional Notes": "Target: 60 FPS at 1080p on Low. SSD Recommended."
+    },
+    "game_info": {
+      "Genre": "Action, Indie",
+      "Developer": "RESURGENT",
+      "Platform": "PC",
+      "Game Size": "22.7 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27095821"
+    },
+    "size": "22.7 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/vnc396u927sm",
+    "fitgirl_url": "https://fitgirl-repacks.site/transience/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Shooter",
+      "First-person",
+      "3D"
+    ],
+    "company": "Resurgent",
+    "updates": [],
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2124100/1571050599/eba65d97e7b384d798b253edeb1ae235207d6b99/1764304420/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "ZEPHON",
+    "url": "https://steamrip.com/zephon-free-download/",
+    "description": "From the developers of Warhammer 40,000: Gladius, ZEPHON is a post-apocalyptic 4X strategy game built on Proxy’s unique tactical combat system. Guide survivors through a turbulent future, navigating unexpected disasters, eldritch horror and cyberpunk monstrosities. What will you do to survive? Humanity emerges, hesitantly, into ruination. Almost nothing is left of the world as we knew it-settlements, forests, seas, mountains-all have been blasted into unfamiliarity. Horribly mutated animals hunt in packs through deformed woodland. Decrepit military robots stumble unknowingly through the ruins, sensors and logic centres blown. Alien soldiers, once impossibly powerful, cower in the wrecks of their ships, praying to heedless gods for rescue. Control the survivors of humanity in a near-future apocalypse of alien origin. Pick a path between the indifferent abominations of the Voice and the uncaring automata of ZEPHON, with city management, turn-based tactical combat, unholy research, diplomatic maneuvering, and branching narrative quests. Gather your allies and pick your actions wisely. On the planet Earth, that was once a cradle of life, the extinction of humanity is at hand. [i]What will you do to survive?[/i] Game Features BATTLE – Intense turn-based survival strategy in both single and multiplayer. Command over 50 unique units in battle-each with its own graphics, voice overs, weapon systems and sets of traits and abilities. Plan out optimal build orders amongst 3 asymmetric paths-Human, Voice and Cyber-or combine them in surprising ways. Deploy tactical operations-interference protocols, otherworldly hymns of decay and even nuclear weapons-to gain an advantage. Combat occurs on the main map-no switching modes and having to auto-resolve battles because they drag on too long. Use distinctive leader abilities in fully-featured multiplayer-with or against your friends. BUILD – Take your settlements from scrappy bases to sprawling metropolises as your faction expands its sphere of influence. Find and grow your cities by constructing buildings on tiles-everything you build needs space. Optimize an empire-wide economy with 11 tiered resources-allowing you to specialize cities by their placement. Recognize each building by its appearance-3 architecture styles to accompany your chosen path. Fortify key strategic points to prevent enemies from assailing your positions-sometimes defense is the best defense. EXPLORE – Traverse the unfamiliarity of the destroyed Earth and unveil its deadly new secrets. Discover dozens of terrain features and phenomena spread across 6 climates-flesh trees, microchip factories, traveling sandstorms, erupting volcanoes and much more. Tune the generation of a new post-apocalyptic game world-cliffsides, ruins and deformed woodland occupied by violent wildlife and expanding NPCs acting out their own agendas. Exterminate packs of mutated animals to collect caches full of rewards, capture outposts and expand your reach-one turn at a time. RESEARCH – As mankind strives to catch up to the new masters of the Earth, you’ll make strange new discoveries that could be just what you need to survive. Unlock over 150 technologies spread across 10 tiers-units, buildings, operations, weapons, abilities and passive bonuses. Advance from post-apocalyptic survivalism-through a blend of magic and cyberpunk aesthetics-before achieving transhuman transcendence. Observe each unit upgrade visualized on the model-outfit regular, large and titanic units with cruise missiles, tunneling nails, deflector shields, and much more. Read exact modifier numbers in tooltips and the easy-to-browse in-game compendium-so you don’t have to scour the internet for information. NEGOTIATE – Diplomatic negotiations are key to staving off defeat-but your opponents are watching your actions and reacting. Roleplay with AI-controlled opponents through diplomatic encounters-each AI comes with their own likes and dislikes based on their character. Establish peace, trading agreements and alliances-or use your influence to antagonize your friends towards each other. Choose sides-ZEPHON, Acrin and Reaver non-player factions permeate the world and need to be contended with. DECIDE – As the clash between ZEPHON and the Acrin continues, your choice of Leader and path will determine who survives in the wreckage of Earth. Steer your empire through multistage, branching, unexpected events-nightmares, cries for help and economic crashes all have to be dealt with. Dive into your chosen leader’s backstory through their unique quest chain-complete it to unlock a permanent reward. Play a key part in determining if humanity, machines or horrors prevail-the clash between ZEPHON and Acrin continues across the planet. Resolve the prophecy that has brought the Acrin to Earth to unlock new game modifiers-all of this has happened before, and it will all happen again. Included DLCs/Bonuses: Original Soundtrack Supporter Upgrade Digital Artbook & Wallpapers The Twisted & The Hollow The Platinum & The Infinite The Syncretic & The Imperious",
+    "cover_image": "https://i1.imageban.ru/out/2024/11/11/5418a7e0438461f96a540455949e1364.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/zephon/screenshots/19/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/zephon/screenshots/13/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/zephon/screenshots/11/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/zephon/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/zephon/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/zephon/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/zephon/screenshots/",
+      "http://s01.riotpixels.net/data/c9/15/c915f700-3e6c-40bc-bc3a-6c6b5123686a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/43/fc/43fc0667-3075-49cb-9137-c00389b9a816.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/89/1d/891d2384-c47c-41ac-9ebf-47d053678a12.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/07/2b/072bdf52-bf42-4e34-a94b-19a610f74da7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/05/44/05443a58-8787-4bc6-a08c-f9f6c1671737.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c2/9a/c29a4585-8ec8-45a4-ab5c-7daca94b5a14.jpg.240p.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1481170/extras/ZEPHONExplore.30.nodither.gif"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i3 / AMD Ryzen 3",
+      "Memory": "8 GB RAM",
+      "Graphics": "Vulkan support with 2 GB VRAM (Nvidia GeForce 10 series / AMD Radeon 400 series)",
+      "Storage": "8 GB available space"
+    },
+    "game_info": {
+      "Genre": "RPG, Strategy",
+      "Developer": "Proxy Studios",
+      "Platform": "PC",
+      "Game Size": "9 GB",
+      "Released By": "RUNE",
+      "Version": "Build 27150447"
+    },
+    "size": "9 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/4tqg57m712oe",
+    "fitgirl_url": "https://fitgirl-repacks.site/zephon/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Strategy",
+      "4X",
+      "Isometric",
+      "3D",
+      "Post-apocalypse",
+      "Turn-based"
+    ],
+    "company": "Proxy Studios",
+    "updates": [
+      {
+        "name": "ZEPHON.The.Syncretic.and.The.Imperious.Update.v1.3.9-RUNE.rar",
+        "url": "https://filecrypt.cc/Container/4E234518A2.html"
+      },
+      {
+        "name": "ZEPHON.The.Syncretic.and.The.Imperious.Update.v1.3.21-RUNE.rar",
+        "url": "https://filecrypt.cc/Container/BA9D127589.html"
+      }
+    ],
+    "video": null,
     "source_cover": "fitgirl",
     "source_screenshots": "fitgirl",
     "source_description": "fitgirl"
