@@ -252126,11 +252126,22 @@
   {
     "title": "Waltz and Jam",
     "url": "https://steamrip.com/waltz-and-jam-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Waltz and Jam is an action-adventure platformer following Waltz, a pure-hearted soul, and Jam, a lovable shape-shifting dog. Journey through the afterlife where the Seven Deadly Sins are reimagined as seven vivid realms. Solve puzzles woven into the world around you, topple mighty bosses, and complete your ticket to enter Uptown. JAM, YOUR BEST FRIEND IN THE AFTERLIFE Jam is far more than an adorable pup. He’s Waltz’s dearest friend and truest partner on this journey beyond! Transform Jam into a Jam Water Ball to bounce and splash, a Jam Trampoline to soar! Mix Jam’s wonderfully wacky transformations with Waltz’s toy skills, and together nothing stands in your way. With Jam by your side, the sky’s the limit, no puzzle too tricky, no darkness too deep to brave together. CURIOUS TOYS, NEW WAYS TO PLAY Scattered across the worlds are toys, each waiting for someone to pick them up, each hiding a peculiar power that aids Waltz on his journey. Put them to clever use to trigger strange contraptions, open hidden passages, and send pesky foes flying. Every new toy unlocks another way to unravel the world, and the path you’ve been searching for might be hiding right under your nose. SEVEN SINS, SEVEN STORYBOOK WORLDS Follow the mysterious Low through seven handcrafted worlds, each reimagining one of the Deadly Sins through its own peculiar hue and mood. From a restaurant clattering with chaos to a castle tangled in light and shadow, to a desert that rolls on like an endless sea, every realm turns like a page in a hand-painted storybook, each with a look all its own. Uncover the tales and secrets tucked into every corner, and solve each world’s puzzles to unearth its treasures. But don’t let the pretty scenery fool you! Something spookier always lurks just beyond the page. THE BOSS BATTLES, EVERY TALE ENDS IN A TRIAL! At the end of each of the seven worlds waits a towering boss, swallowed whole by the sin it embodies. Read its every move, find an opening, and use your toys, Jam’s transformations, and even the environment itself to turn the tide. Conquer each colossal trial and claim its stamp, and with every victory Waltz and Jam draw one step closer to Uptown.",
+    "cover_image": "https://i7.imageban.ru/out/2026/12/12/3b6666547d3c1280ca913de3187470e3.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/8d799a84d09504815a4853cbdb329b8c3a32a2de/ss_8d799a84d09504815a4853cbdb329b8c3a32a2de.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/0012a88a24f2c250d52d1842428ebc3e94d9e497/ss_0012a88a24f2c250d52d1842428ebc3e94d9e497.1920x1080.jpg"
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/waltz-and-jam/screenshots/",
+      "http://s01.riotpixels.net/data/c0/61/c061266f-ec6a-40cc-b0fa-1152ed3b2cf8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e9/07/e9078c71-22f5-4bd7-abbe-0a424382b760.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/74/fe/74fea397-4742-43cb-8aa4-8e18d6c59fd1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/58/3a/583a3000-acff-4aa9-bb41-f5da0a0be315.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b5/8b/b58b8da7-a173-4be5-9544-79ac2b39b513.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/dd/d8/ddd8258a-74b9-4553-9ecd-ec5091c9c6e6.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS": "Windows 10/11",
@@ -252150,15 +252161,20 @@
     "size": "4.6 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/8fqv2bqoju5f",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/waltz-and-jam/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Arcade",
+      "Platform adventure",
+      "Top-down",
+      "3D"
+    ],
+    "company": "Krafton Game Union, Flyway Games",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2686570/1812386927/baa32068d56f98b3d251aa2187095c12f043283b/1791522397/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Who’s Cheating?",
