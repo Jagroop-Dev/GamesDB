@@ -249180,11 +249180,22 @@
   {
     "title": "Cozy Game Restoration",
     "url": "https://steamrip.com/cozy-game-restoration-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Cozy Game Restoration is about the quiet satisfaction of restoring something that matters. You’ll unwrap carefully sealed packages to discover old, battered video game cartridges. They’ll be covered in stickers, markers, dust, and all the accumulation of time. Each one is different, flawed in its own way, and waiting to be brought back to life. RESTORE FORGOTTEN RETRO GAMES Every cartridge is procedurally dirtied. Some have clean labels but cracked shells. Others are scuffed, drawn on, or covered in adhesive residue. Grime is layered. Dust, ink, discoloration, stickers, and scratches each require a different tool to remove. Surfaces stretch, smear, and lift as you work. It’s slow, tactile, and satisfying. LOOT BOXES BUT IN A GOOD WAY Game cartridges will arrive inside mystery parcels sealed with tape. You’ll peel them open by hand, lifting the flaps, and wrestling with sticky tape to see what’s inside. Each game has randomized conditions and visuals, with 108 distinct titles inspired by classics from the 1980s to early 2000s. Some are common finds, but others can be much rarer. You’ll encounter regional variants of carts, sticker artwork, and even shells made of gold (or better). Every game you restore will bring you closer to completing your collection, and there’s always a chance something unexpected will show up. COMPLETE YOUR COLLECTION As you restore games, you’ll complete collection-based quests. This might be simple stuff like “collect three puzzle games”, or “two rare platformers”, but you’ll also see more unique things which work with the game’s in-game calendar like “Have 4 sci-fi games on your game shelf on November 7”. Each finished quest will reward you with a gift. Inside will be a decoration or cosmetic for your collection room that you can use to make it a little more personal. BUILT FOR THE FEELING There’s no timer and no fail state in this game, but that doesn’t mean it’s a shallow experience. There’s a deep set of interwoven systems which keeps gameplay varied and interesting, all whilst respecting the quiet chill vibes of a cleaning game. If you’ve ever carefully peeled a sticker, dug through 2nd hand store games for a rare gem, or reminisced about your old collection, this is for you.",
+    "cover_image": "https://i4.imageban.ru/out/2026/12/13/7f554d07e8f6921bcf5e6ebbfe6ae8ee.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3581230/9dceadf5daba17712fa5daafe87d35aa3de066ec/ss_9dceadf5daba17712fa5daafe87d35aa3de066ec.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3581230/0d1a544f96809ba95fa92bcac46e4554bf0a39f7/ss_0d1a544f96809ba95fa92bcac46e4554bf0a39f7.1920x1080.jpg"
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/cozy-game-restoration/screenshots/",
+      "http://s01.riotpixels.net/data/81/1e/811e197e-3320-4339-b74e-e458b0813751.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c2/0d/c20dbd44-658c-4e90-bd1e-67b80dbd4947.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/88/6e/886e2ff6-a26c-49d6-83fa-7cfb2e94036d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c5/de/c5de8522-f7cf-4689-a5fa-ebf28ab22550.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d6/9c/d69c9434-ff45-48e1-9ebd-d8234841f4ec.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/31/12/3112a38b-273b-4b80-b95d-195d330ae4bf.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS": "Windows 10 and Windows 11",
@@ -249207,15 +249218,20 @@
     "size": "2 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/uf1r3fnyjz57",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/cozy-game-restoration/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Lifestyle",
+      "Physics-based",
+      "First-person",
+      "3D"
+    ],
+    "company": "Parasol Corp",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/3581230/710333881/feb238d232ebd1dbe9b3aecd2e0e29e2a4976add/1793835870/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Enotria: The Last Song",
@@ -251640,11 +251656,22 @@
   {
     "title": "Book Nook",
     "url": "https://steamrip.com/book-nook-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Build tactile, satisfying miniature diorama scenes piece by piece in Book Nook. Complete beautiful book nooks as you place furniture, decorations, and tiny details. Relax and enjoy the peaceful reward of every detail falling into place, as you slowly unfold memories with each diorama you build. Zen Puzzles Take things slow and enjoy the process. There’s no timers, no pressure. Just the quiet pleasure of figuring out where each piece belongs and that gentle “click” when everything fits. Enjoy the satisfying snapping of beautifully hand drawn pieces in a comforting sensory experience. See it reveal itself over time like a jigsaw as you carefully select what goes where. Diorama Assembly Watch your miniature nook come together step by step. Position each element carefully, from larger furniture to delicate decorations, and see the scene gradually take shape in a soothing, hands-on way. All the satisfaction of a real craft kit, with none of the clutter. Finishing Touches Add personality with books, plants, ornaments, and small details. Arrange the final elements to complete each cozy corner and give every nook its own appeal. Add miniature details that add massive charm. Learn what it means to build a life together, in this short, restful, cozy experience.",
+    "cover_image": "https://i5.imageban.ru/out/2026/12/13/556b348d2f7409203bc6476722b2c4b9.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/ab54d5f51dd78efdd4c95e4df47dd9235da847f0/ss_ab54d5f51dd78efdd4c95e4df47dd9235da847f0.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/782511a6a59b1cecfaf1fbccb9f2711c51c760ec/ss_782511a6a59b1cecfaf1fbccb9f2711c51c760ec.1920x1080.jpg"
+      "https://en.riotpixels.com/games/book-nook/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/book-nook/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/book-nook/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/book-nook/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/book-nook/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/book-nook/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/book-nook/screenshots/",
+      "http://s01.riotpixels.net/data/f0/0a/f00a9fdf-bd6d-4f92-bef1-6188ecbd9d79.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d4/1c/d41c32d2-0586-444c-8723-c682061a015a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0d/d0/0dd0dd4b-2b2b-4be9-94ae-05aad29e1c38.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/0b/2e/0b2e334a-477d-4184-bafa-65b4d8ba3bbe.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/bb/e6/bbe6423f-7255-477c-b726-b597fabb955c.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/45/70/4570d0b4-bb7a-4d3e-959f-996ff2988c46.jpg.240p.jpg"
     ],
     "system_requirements": {
       "notes": "Requires a 64-bit processor and operating system",
@@ -251665,15 +251692,21 @@
     "size": "2 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/vs2947ypj9rt",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/book-nook/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Lifestyle",
+      "Logic",
+      "Puzzle",
+      "First-person",
+      "3D"
+    ],
+    "company": "Malapata Studio, Wings",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/4414620/1130196716/388bf4d94a9103c2f0ab3815155f5ca539283297/1794831953/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Booster Pack Heroes",
@@ -253075,6 +253108,122 @@
     "size": "143 MB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/vdbbjw50io5l",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Abyssal Lapidary",
+    "url": "https://steamrip.com/abyssal-lapidary-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/19c700e415dc0b3802ca74c1e380130b666870be/ss_19c700e415dc0b3802ca74c1e380130b666870be.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/26a6a844a193fb9b5ee5e9710cc13744ff7790b5/ss_26a6a844a193fb9b5ee5e9710cc13744ff7790b5.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1650 / GTX 1060 6GB / AMD Radeon RX 570（4 GB 显存）",
+      "DirectX": "Version 12",
+      "Storage": "10 GB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, RPG, Simulation",
+      "Developer": "Light Worm",
+      "Platform": "PC",
+      "Game Size": "7.9 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27309189"
+    },
+    "size": "7.9 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/oa4x3kvwedhm",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "10 Million Pixels",
+    "url": "https://steamrip.com/10-million-pixels-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4738100/a5150ff9f192571373991638239aae5e434f27cd/ss_a5150ff9f192571373991638239aae5e434f27cd.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4738100/dc9e270cc32e69f3a6c42285ad264e42b2076d37/ss_dc9e270cc32e69f3a6c42285ad264e42b2076d37.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 (64-bit)",
+      "Processor": "Intel Core i5 or AMD equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630",
+      "DirectX": "Version 11",
+      "Storage": "4 GB available space",
+      "Sound Card": "DirectX compatible"
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Indie, Simulation, Strategy",
+      "Developer": "BATTLE LAB",
+      "Platform": "PC",
+      "Game Size": "235.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27298438"
+    },
+    "size": "235.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/gi3d84g1id8i",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "DeCube",
+    "url": "https://steamrip.com/decube-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5478190/d877be6220e8837c4fc84735b272855bc06b35cc/ss_d877be6220e8837c4fc84735b272855bc06b35cc.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5478190/da43b00dcf7c3fd3a66c5419bdc7862026c37ed4/ss_da43b00dcf7c3fd3a66c5419bdc7862026c37ed4.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel i5-9600k",
+      "Memory": "8 GB RAM",
+      "Graphics": "Nvidia GTX 1660",
+      "Storage": "400 MB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, Simulation",
+      "Developer": "BiteMe Games",
+      "Platform": "PC",
+      "Game Size": "184 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27355066"
+    },
+    "size": "184 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/741d0beu176t",
     "fitgirl_url": null,
     "fitgirl_matched": false,
     "genres": [],
