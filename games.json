@@ -249020,11 +249020,22 @@
   {
     "title": "Terralysia",
     "url": "https://steamrip.com/terralysia-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Leave nothing but a trail of destruction in your wake as you dismantle the unjust systems within Terralysia. Engage in a captivating gameplay cycle where you’ll confront the relentless orchestration of insidious dream-weaving engines crafted by scientists. These engines will continuously spawn deadly swarms of enemies and various worlds for you to get lost in. Equip yourself with an arsenal of potent items and spells and establish yourself as an unstoppable force. Features Experience fluid third-person combat while attempting to battle your way out of your prison, veiled in a colorful dream-like world. Each map is unique in both visuals and playstyles, with different objectives and bosses. Unleash fiery storms as a mage, pierce through your foes with an archer’s precision, or carve bloody paths as a melee fighter using your sword to slash through hordes of monsters. Each playable character offers a unique and satisfying experience, but unlocking these characters will not be easy. Grow your powers by collecting experience fragments scattered throughout the world and dropped from defeated enemies. Use power-ups to gain an advantage over more ferocious foes, upgrade stat-enhancing items to become overpowered, and combine different spells to discover game-breaking synergies. The longer you survive in Terralysia, the closer you get to learning the truth about the vibrant and brutal prison that you are trapped in. Your extended survival however, comes with increasing challenges. Enemies will grow in power and formidable bosses will seek to stand in your way and slow your progress. Complete randomized objectives to accelerate your progression in hopes of breaking the never-ending loop you find yourself in.",
+    "cover_image": "https://i1.imageban.ru/out/2026/12/15/976c7479db5227befff97595ccf58137.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2540670/f199f26e8d24cbd9326103b9e011bf88041f7010/ss_f199f26e8d24cbd9326103b9e011bf88041f7010.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2540670/ss_bde6d5f4dc7d2c03d9f13449ce537eed52c336f2.1920x1080.jpg"
+      "https://en.riotpixels.com/games/terralysia/screenshots/17/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/terralysia/screenshots/15/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/terralysia/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/terralysia/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/terralysia/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/terralysia/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/terralysia/screenshots/",
+      "http://s01.riotpixels.net/data/19/83/19832492-cd48-4f81-b68c-fa8033da5322.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/96/f2/96f2d4a7-094f-4185-ae70-1ad516dba9da.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/68/07/68076b84-8b72-4ac9-993f-aad6c579d4a9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/94/9b/949b9387-bbe5-418d-b445-541344a9d0d5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cd/b8/cdb803fa-c2ac-4ccf-be82-76a6c62c1cd4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/69/75/697521cd-876f-409f-809f-ca65506b9fdc.jpg.240p.jpg"
     ],
     "system_requirements": {
       "notes": "Requires a 64-bit processor and operating system",
@@ -249047,15 +249058,20 @@
     "size": "2.1 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/77zx5wpfkj17",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/terralysia/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Third-person",
+      "3D",
+      "Fantasy"
+    ],
+    "company": "Tiny Game Dev",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2540670/1605923212/6ae9aeed91d9c47e6353291e54d4f50336d209dd/1794056446/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "EA SPORTS FC 27",
@@ -253233,5 +253249,163 @@
     "source_cover": "steamrip",
     "source_screenshots": "steamrip",
     "source_description": "steamrip"
+  },
+  {
+    "title": "GEARSMITH",
+    "url": "https://steamrip.com/gearsmith-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5467120/5d10702035e4123d5d5fd2ff447067395cf7f1d5/ss_5d10702035e4123d5d5fd2ff447067395cf7f1d5.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5467120/68b1efb11a18acd9f07d8688bdcd75e2aacbd833/ss_68b1efb11a18acd9f07d8688bdcd75e2aacbd833.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Dual-core 2.0 GHz",
+      "Memory": "4 GB RAM",
+      "Graphics": "OpenGL 3.3 compatible GPU (Intel HD Graphics 4000 or better)",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie, RPG, Strategy",
+      "Developer": "Starwick Studio",
+      "Platform": "PC",
+      "Game Size": "289.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27377690"
+    },
+    "size": "289.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/6uherkxne93f",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Grand Theft Auto VI / GTA 6",
+    "url": "https://steamrip.com/grand-theft-auto-vi-free-download/",
+    "description": "Grand Theft Auto VI is a 2026 open-world action-adventure game developed and published by Rockstar Games. Released on November 19, 2026, the game follows playable protagonists Jason Duval and Lucia Caminos—a Bonnie and Clyde-inspired duo—as a botched score pulls them into a state-wide criminal conspiracy. Set in the modern-day fictional state of Leonida, based on Florida, the story spans Vice City along with regions like the Leonida Keys, Grassrivers, and Port Gellhorn. Players can switch between Jason and Lucia to tackle main missions, major heists, and open-world robberies while shaping their relationship through choices and time spent together. Gameplay blends high-speed driving, combat, and exploration with simulation mechanics such as vehicle fuel and security systems, limited weapon carry capacity, and a five-tier “Criminal Profile” that reacts to how the player handles crime. As the eighth main entry in the Grand Theft Auto series, the game arrived thirteen years after Grand Theft Auto V to widespread critical acclaim and historic launch sales. Its satirical take on modern American and Floridian culture pairs with an expansive world filled with accessible interiors, side activities, and a large campaign.",
+    "cover_image": "https://i6.imageban.ru/out/2026/12/02/100bfca4e00e8b0092ec1df98ba4b66f.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/grand-theft-auto-6/screenshots/78/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/grand-theft-auto-6/screenshots/76/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/grand-theft-auto-6/screenshots/69/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/grand-theft-auto-6/screenshots/54/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/grand-theft-auto-6/screenshots/43/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/grand-theft-auto-6/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/81/4f/814f662e-bcc0-4881-84b8-b0564fd113bf.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1a/3a/1a3a1efb-ae11-49eb-a80a-b6ca86216a23.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ab/13/ab134f56-ba75-475b-810a-ea8d81d06ace.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/cb/62/cb62cdd9-d684-49f8-92cc-e5effa48d9da.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8c/73/8c731b59-20cf-41a7-abcb-25d44b356135.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/56/1f/561fe275-8652-42f8-a1fe-6b57b337abec.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 11 (64-bit)",
+      "Processor": "Intel Core i5-12400F or AMD Ryzen 5 5600",
+      "Memory": "16 GB RAM (Dual-Channel)",
+      "Graphics": "NVIDIA GeForce RTX 3060 (12 GB) or AMD Radeon RX 6700 XT (12 GB)",
+      "DirectX": "Version 12",
+      "Storage": "250 GB available space (NVMe SSD required)"
+    },
+    "game_info": {
+      "Genre": "Action, Simulation, Open World",
+      "Developer": "Rockstar Games",
+      "Platform": "PC",
+      "Game Size": "194 GB",
+      "Released By": "Xbox Series Recompile (VODKA v0.7.5)",
+      "Version": "v1.0.2.1 | Xbox Series S/X",
+      "Launch the Setup": "Open the vodka-win64 folder and double-click vodka-launcher.exe to start the launcher. Note: If prompted, allow the launcher to install any required components and runtimes.",
+      "Select Your Game Directory": "Once the launcher opens, look under the Play tab for the Choose your game folder option. Click Choose folder and select your extracted GTA VI folder. Tip: You can also set or change this directory anytime under Settings > Game & Paths .",
+      "Apply Recommended PC Settings": "Navigate to the PC Setup section and click Apply all recommended to automatically configure the optimal settings for your system.",
+      "Verify Runtimes": "Open the Runtime section and make sure all required runtimes are properly installed.",
+      "Configure Graphics & Controls (Optional)": "Adjust your resolution, upscaling, and visual presets under Settings > Graphics . Switch between Mouse/Keyboard or Controller layouts under Settings > Controls .",
+      "Settings > Graphics": "ion, upscaling, and visual presets under Settings > Graphics .",
+      "Settings > Controls": "e/Keyboard or Controller layouts under Settings > Controls .",
+      "Compile Shaders & Play": "Click Prepare Shaders and wait for the process to finish completely. Once done, hit Play and enjoy the game!"
+    },
+    "size": "194 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/tm6zkbbzs45n",
+    "fitgirl_url": "https://fitgirl-repacks.site/grand-theft-auto-6-xbox-recompile/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Shooter",
+      "Driving",
+      "Open world",
+      "Third-person",
+      "3D"
+    ],
+    "company": "Rockstar Games",
+    "updates": [
+      {
+        "name": "setup-alt.exe",
+        "url": "https://www.keeplinks.org/p41/wwm3nuhxjizv2"
+      },
+      {
+        "name": "FC Mirror",
+        "url": "https://filecrypt.cc/Container/74D7F32F80.html"
+      },
+      {
+        "name": "AmericasLauncher-v3.2.2-win-x64.zip",
+        "url": "https://www.keeplinks.org/p41/d4ym8pl1z310o"
+      },
+      {
+        "name": "FC Mirror",
+        "url": "https://filecrypt.cc/Container/A427FCB805.html"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/isaac-btw/AmericasLauncher"
+      },
+      {
+        "name": "VILauncher_2.5.0_x64-setup.exe",
+        "url": "https://www.keeplinks.org/p41/remqacuex0lfw"
+      },
+      {
+        "name": "FC Mirror",
+        "url": "https://filecrypt.cc/Container/110D26A502.html"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/dazacode/vilauncher"
+      },
+      {
+        "name": "ViceLauncher-Setup-2.4.5.exe",
+        "url": "https://www.keeplinks.org/p41/oyl8f0pzzt3gt"
+      },
+      {
+        "name": "FC Mirror",
+        "url": "https://filecrypt.cc/Container/01FB4D35E3.html"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/LuckyHead11/ViceLauncher"
+      },
+      {
+        "name": "ViceLauncher-2.4.5-portable-win-x64.zip",
+        "url": "https://www.keeplinks.org/p41/o5tcbsg8oda6l"
+      },
+      {
+        "name": "FC Mirror",
+        "url": "https://filecrypt.cc/Container/C0632D4840.html"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/LuckyHead11/ViceLauncher"
+      }
+    ],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   }
 ]
