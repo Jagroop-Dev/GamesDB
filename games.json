@@ -245740,11 +245740,22 @@
   {
     "title": "Golden Swirl",
     "url": "https://steamrip.com/golden-swirl-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "This is a deckbuilder, but you survive by strategically dodging every attack. This is not merely a card game. it is a life-and-death struggle. Golden Swirl breaks the mold, seamlessly fusing the depth of deckbuilding strategy with the adrenaline of action-combat evasion. Calculated Strategy – Construct your unique deck, equip bizarre relics, and carefully plan your route through the abyss. Life-or-Death Execution – Move, dodge, and seize the perfect moment to play your cards amidst the clash of steel and magic. Mind and reflexes are both essential, a single moment of hesitation, and you will meet your end in the very next room. Game Features Utilize the timing of every card played to reposition and adjust your attack vectors. Break free from the static, turn-based exchanges of traditional card games! Every deck you build dictates your combat rhythm. Strategy and execution! you cannot survive without both. The full release features 7 distinct characters, each with their own unique starting relics and card pools. Dive deep into character customization, tailor your build to perfectly match your preferred playstyle. Over 100 relics, 120 cards, and a rich array of card runes allow you to forge unique builds tailored to each character’s traits. Discover deep synergies between cards, triggering these chained mechanisms will exponentially amplify their effects. Every choice you make ripples through the “Golden Will.” These events dictate your path forward and silently erode your character’s state, subtly yet fundamentally twisting your deck’s composition. Confronted with choices and trials, the whims of fate are tested directly against the deck in your hands. The successes or failures born of calculated risks are a cruel double-edged sword. Every expedition generates a unique array of maps, enemies, NPCs, and treasures. Your choices will permanently alter your combat rewards and resource progression. Not every soul you encounter is a friend—from maddened merchants to silent swordsmen, over 20 NPCs harbor their own tragic tales, heavily warped by the swirling abyss. The ever-shifting, shattered realm ensures no two journeys are ever alike. You will embark on your crusade from disparate starting area, armed with mysterious boons. Traversing this abyss of madness and whispers is an extreme trial of endurance. At the end of this grueling gauntlet awaits a mysterious and unspeakable culmination",
+    "cover_image": "https://i7.imageban.ru/out/2026/12/17/d2193470bd55da06afcd609b6ec6c5ee.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3353800/a15e378122d2d4a87ad7304b091f9caeafdf090c/ss_a15e378122d2d4a87ad7304b091f9caeafdf090c.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3353800/9bba162f3568e400dc6fedb82bc5e802de1c6f9f/ss_9bba162f3568e400dc6fedb82bc5e802de1c6f9f.1920x1080.jpg"
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/11/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/golden-swirl/screenshots/",
+      "http://s01.riotpixels.net/data/b2/e1/b2e14816-c7be-4c2b-8573-726de9e6a577.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/01/a1/01a18840-fdc6-4da7-9867-70411a516f47.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e1/e1/e1e1ca56-bcb9-40f9-9167-03276fcb2d03.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ad/b7/adb7729b-84ea-4125-8802-624fec94c25e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/88/7f/887f3d51-a93b-4ab1-9b61-b39f2b5a2555.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2f/ac/2facd4f8-c1d2-4a09-b938-81d5fb766725.jpg.240p.jpg"
     ],
     "system_requirements": {
       "notes": "Requires a 64-bit processor and operating system",
@@ -245766,15 +245777,20 @@
     "size": "1.5 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/jlfqhjdgt3zm",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/golden-swirl/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Deck-building",
+      "Isometric",
+      "2D"
+    ],
+    "company": "Infini Fun, Snako Production",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/3353800/137748811/ba34d7c38481678e92f6f3217dfd83e9502adb05/1789031622/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Olga – Episode 1",
@@ -253547,5 +253563,649 @@
     "source_cover": "fitgirl",
     "source_screenshots": "fitgirl",
     "source_description": "fitgirl"
+  },
+  {
+    "title": "Chef Knight",
+    "url": "https://steamrip.com/chef-knight-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4304930/2fe71c9354c0b40decd17c50796fca4c79c4b77b/ss_2fe71c9354c0b40decd17c50796fca4c79c4b77b.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4304930/bd03b8c9a3e350884fb2d6a05e5a597dddaa9b72/ss_bd03b8c9a3e350884fb2d6a05e5a597dddaa9b72.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 version 21H1",
+      "Processor": "Intel i5-4590 or similar",
+      "Memory": "8 GB RAM",
+      "Graphics": "Geforce GTX 1050 or similar",
+      "DirectX": "Version 11",
+      "Storage": "500 MB available space",
+      "Additional Notes": "Targets 1080p, 60fps"
+    },
+    "game_info": {
+      "Genre": "Action, Casual, Indie, Simulation, Strategy",
+      "Developer": "Clover Bite",
+      "Platform": "PC",
+      "Game Size": "161 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 25581683"
+    },
+    "size": "161 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/w2lfy6sdvepz",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Drawquarium",
+    "url": "https://steamrip.com/drawquarium-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4045480/bfbdf96f0acc3fef9a94f7155976f7e6b9601a0a/ss_bfbdf96f0acc3fef9a94f7155976f7e6b9601a0a.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4045480/df52832da4f314b96bf0598a673d52dd2262ee1c/ss_df52832da4f314b96bf0598a673d52dd2262ee1c.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64bit",
+      "Processor": "Quad-core Intel i5-8400 / AMD Ryzen 5 1600 (or equivalent)",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GTX 1060 / AMD RX 580 (6 GB VRAM)",
+      "DirectX": "Version 12",
+      "Storage": "700 MB available space",
+      "Sound Card": "DirectX compatible sound card"
+    },
+    "game_info": {
+      "Genre": "Simulation",
+      "Developer": "byKaleb",
+      "Platform": "PC",
+      "Game Size": "397.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27481367"
+    },
+    "size": "397.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/s05sw7veep9w",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Citystate Metropolis",
+    "url": "https://steamrip.com/citystate-metropolis-free-download/",
+    "description": "Citystate II goes back to the origins of what made city builders such as SimCity 4 captivating and demanding by offering realistic urban simulation systems centered on civic and economic matters. Special attention was given to freedom of play, this is an old-school sandbox game with no limitations nor goals. And you can play with or without politics. This game contains economic slang, a bunch of statistics and depicts political ideologies in an arbitrary and subjective way. Citystate II is intended for mature audiences. Game Features More than 220 unique buildings (including real-scale skyscrapers), 8 road types, railways and subways. Power and water management. Schools, hospitals, fire and police stations. Large city maps (320×320 tiles), with up to 64 buildable cities per Nation. Flag creator and mod-ready maps. Unemployment, income distribution and social ladder. Money printing, inflation rate and corruption. Immigration policies, to precisely control the speed of the population’s growth. 51 policies offering a total of 204 distinct options to choose from representing all sides of the political spectrum. Policy creator, to edit and enact custom laws. Religion, birth rates and political affiliations. Riots, fires, plane crashes, organized crime. Slums and urban decay. Bankruptcy.",
+    "cover_image": "https://i5.imageban.ru/out/2021/09/25/c47a3048cd8f375731d34c2fc27445a6.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/citystate-2/screenshots/20/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/citystate-2/screenshots/17/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/citystate-2/screenshots/14/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/citystate-2/screenshots/12/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/citystate-2/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/citystate-2/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/4a/c9/4ac91875-101e-457d-9d5c-8388cd973c05.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2c/bc/2cbcdea2-2a63-4be2-bb2e-4969a9da40a6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/04/59/045977fc-97a7-4338-b6e8-16e2231db2a7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/63/f1/63f18aac-5abb-47d8-a1e9-2dbbd727760d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b8/df/b8dfb8a8-4aaa-4d25-926a-e85b95942881.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1c/99/1c999d98-6d5d-4749-ba81-d508f3b16ad7.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64 Bit / Windows 11",
+      "Processor": "Intel i3-10300 / AMD Ryzen 5 3600",
+      "Memory": "12 GB RAM",
+      "Graphics": "NVIDIA GTX 1060 (6GB) / AMD RX 5600XT (6GB)",
+      "DirectX": "Version 12",
+      "Storage": "10 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation, Strategy, Free To Play, Early Access",
+      "Developer": "Andy Sztark",
+      "Platform": "PC",
+      "Game Size": "3 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27369800"
+    },
+    "size": "3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/it2l8bcl1osc",
+    "fitgirl_url": "https://fitgirl-repacks.site/citystate-2/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Managerial",
+      "Isometric",
+      "3D"
+    ],
+    "company": "Andy Sztark",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Funeral for the Sun",
+    "url": "https://steamrip.com/funeral-for-the-sun-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4088360/4029f03cc2b538ab02d460bd22fecb7c3da060a7/ss_4029f03cc2b538ab02d460bd22fecb7c3da060a7.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4088360/e50207b2a3bb4af79256df7020e0a78f86c7312e/ss_e50207b2a3bb4af79256df7020e0a78f86c7312e.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 (64-bit)",
+      "Processor": "Intel Core i3 or equivalent",
+      "Memory": "4 GB RAM",
+      "Graphics": "Integrated graphics (Intel HD 4000 or better)",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "Nicolás G. Cid Delgado",
+      "Platform": "PC",
+      "Game Size": "1018.1 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27203392"
+    },
+    "size": "1018.1 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/reyz70pnjb89",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Meltdown Crew",
+    "url": "https://steamrip.com/meltdown-crew-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4824220/1ff1c2b4ede04d056fa30023347dd0fac88e1488/ss_1ff1c2b4ede04d056fa30023347dd0fac88e1488.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4824220/15c323d90bd6678d10296b192e76ce31bbae3cec/ss_15c323d90bd6678d10296b192e76ce31bbae3cec.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 or 11 (64-bit)",
+      "Processor": "Intel Core i3-4130 / AMD FX-6300 or equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X or equivalent",
+      "DirectX": "Version 11",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Simulation, Strategy",
+      "Developer": "Meltdown Games",
+      "Platform": "PC",
+      "Game Size": "871 MB",
+      "Released By": "Unsteam + CSF",
+      "Version": "Build 27416116"
+    },
+    "size": "871 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/zf0emp2c6vkt",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "GrimKeep",
+    "url": "https://steamrip.com/grimkeep-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3509380/f5f07ec4db7569555d8ffddb217ffe016edd79b9/ss_f5f07ec4db7569555d8ffddb217ffe016edd79b9.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3509380/0ec6c2d6ab0910b1c39acee616ebc495b955d445/ss_0ec6c2d6ab0910b1c39acee616ebc495b955d445.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i3-4130 / AMD FX-4300 or equivalent (dual-core, 2.5 GHz, SSE2)",
+      "Memory": "4 GB RAM",
+      "Graphics": "DirectX 11 compatible, 1 GB VRAM: Intel HD Graphics 4400 / NVIDIA GeForce GT 730 / AMD Radeon R7 240 or equivalent",
+      "DirectX": "Version 11",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie, RPG",
+      "Developer": "Resolution Games",
+      "Platform": "PC",
+      "Game Size": "499.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27320823"
+    },
+    "size": "499.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/in2yo21yhhcf",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Mesmalie",
+    "url": "https://steamrip.com/mesmalie-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3534790/9cef6d42320123177f70bcb33e8443574660724b/ss_9cef6d42320123177f70bcb33e8443574660724b.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3534790/cfefd7f30aa638035c41635ce8ac8d37b502f59b/ss_cfefd7f30aa638035c41635ce8ac8d37b502f59b.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "Intel Core i5-6200U",
+      "Memory": "2 GB RAM",
+      "Graphics": "Intel HD Graphics",
+      "Storage": "200 MB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "Rain (orbitaldot)",
+      "Platform": "PC",
+      "Game Size": "176.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27481216"
+    },
+    "size": "176.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/dz2c8iq1gaox",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Message From Aliens",
+    "url": "https://steamrip.com/message-from-aliens-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1858720/0cb5d5c881168c1cdd99a8f8359f0cbc23adb8cb/ss_0cb5d5c881168c1cdd99a8f8359f0cbc23adb8cb.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1858720/5a08376364719b9537bd44235996f0e476589d16/ss_5a08376364719b9537bd44235996f0e476589d16.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "win 10"
+    },
+    "game_info": {
+      "Genre": "Indie, Strategy",
+      "Developer": "Artless Games",
+      "Platform": "PC",
+      "Game Size": "112.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27436188"
+    },
+    "size": "112.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/x7hxf70s5433",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "MONOMOON",
+    "url": "https://steamrip.com/monomoon-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3285880/10f2e71ae906e511f6f6ca062cef5e2396010b14/ss_10f2e71ae906e511f6f6ca062cef5e2396010b14.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3285880/03f3c0a759b3ac57a155e436370086e82b411eaa/ss_03f3c0a759b3ac57a155e436370086e82b411eaa.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "2 GHz",
+      "Memory": "8 GB RAM",
+      "Graphics": "Relatively modern dedicated graphics card",
+      "Storage": "350 MB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "Gentle Giant",
+      "Platform": "PC",
+      "Game Size": "317.9 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27098399"
+    },
+    "size": "317.9 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/a2lwn7fd0q47",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Money for Girls: Amortized",
+    "url": "https://steamrip.com/money-for-girls-amortized-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4833450/dbfe83842ff5ccf322a5f4bba6161685a00bbd36/ss_dbfe83842ff5ccf322a5f4bba6161685a00bbd36.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4833450/1488d646c52bb6a2d5db4604cc73991496a41fa3/ss_1488d646c52bb6a2d5db4604cc73991496a41fa3.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "2.0 GHz Core 2 Duo or Ultimate Omega DeathChip",
+      "Graphics": "HyperRomance GPU Made With Worker Blood $66666667348478234783472938$",
+      "Storage": "1 GB available space",
+      "Sound Card": "You will love the way it sounds.",
+      "VR Support": "We do not support the false reality.",
+      "Additional Notes": "How did i get here…i’m trapped!!"
+    },
+    "game_info": {
+      "Genre": "Indie, RPG",
+      "Developer": "Porpentine",
+      "Platform": "PC",
+      "Game Size": "1.2 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27490074"
+    },
+    "size": "1.2 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/64mf26dokmby",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Milki Delivery",
+    "url": "https://steamrip.com/milki-delivery-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4259360/b121eee64bd0a1c44ef90c86e288787dc6d35a59/ss_b121eee64bd0a1c44ef90c86e288787dc6d35a59.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4259360/2a38f5c0b488fe10acaca84ad9795e6c11990289/ss_2a38f5c0b488fe10acaca84ad9795e6c11990289.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 version 21H1 (build 19043) or newer",
+      "Processor": "x86, x64 architecture",
+      "Memory": "4 GB RAM",
+      "Graphics": "Integrated graphics should be enough",
+      "Storage": "300 MB available space",
+      "Additional Notes": "4:3 unsupported. If you have a very potato PC and the game runs slowly on it, feel free to contact me so I can update this."
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Indie, Simulation",
+      "Developer": "Blibloop",
+      "Platform": "PC",
+      "Game Size": "224.1 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27170940"
+    },
+    "size": "224.1 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/hm36176jj1o3",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Peripeteia",
+    "url": "https://steamrip.com/peripeteia-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1437760/ss_756ae6fbac7a066b56746cae0604fe6ad6089bc5.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1437760/ss_e15dd5aba50d20f1c57342dd1deddf77dd5b0543.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Really just about anything made after 2015",
+      "Memory": "6 GB RAM",
+      "Graphics": "Dedicated GPU supporting Shader Model 5",
+      "DirectX": "Version 11",
+      "Storage": "6 GB available space",
+      "Additional Notes": "AMD GPUs will perform worse than Nvidia equivalents. Integrated GPUs will also struggle."
+    },
+    "game_info": {
+      "Genre": "Action, Indie, RPG, Simulation, Early Access",
+      "Developer": "Ninth Exodus",
+      "Platform": "PC",
+      "Game Size": "3.5 GB",
+      "Released By": "DRM-Free + CSF",
+      "Version": "Build 27452039"
+    },
+    "size": "3.5 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/3rf5oukk8iyz",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Small Spaces",
+    "url": "https://steamrip.com/small-spaces-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3151380/d4fa7668dc8adcbf552d7307d7b52de262f6c4c8/ss_d4fa7668dc8adcbf552d7307d7b52de262f6c4c8.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3151380/1e46bbed41312222a09e0ce3059206a36a6c9585/ss_1e46bbed41312222a09e0ce3059206a36a6c9585.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i3-8100 or AMD Ryzen 3",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1080 or AMD Radeon RX Vega 64",
+      "DirectX": "Version 12",
+      "Storage": "10 GB available space",
+      "Sound Card": "Yes"
+    },
+    "game_info": {
+      "Genre": "Casual, Simulation, Early Access",
+      "Developer": "smilestone games",
+      "Platform": "PC",
+      "Game Size": "6.2 GB",
+      "Released By": "RUNE + CSF",
+      "Version": "Build 27131299"
+    },
+    "size": "6.2 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/lz91dbcpau4p",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Nocturnal 2",
+    "url": "https://steamrip.com/nocturnal-2-free-download/",
+    "description": "Nocturnal 2 is an atmospheric action adventure game that invites you to explore the dark depths and towering heights of the city of Ytash. Features Explore an interconnected city, discover hidden passages, and unlock new paths with new abilities. Use your flaming sword to fight enemies and bring fire back to the city. Enjoy fast, fluid movement and responsive combat. Discover a hand-drawn world inspired by Persian architecture. Gather strange arcana and poems that may lead you down unexpected paths.",
+    "cover_image": "https://i2.imageban.ru/out/2026/11/17/c24eee784f1af2dd1fe0763e595ceb72.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/nocturnal-2/screenshots/",
+      "http://s01.riotpixels.net/data/b2/88/b28811bb-2055-45b4-8e23-bd2574d3d506.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/65/5e/655e8e14-ff26-49a8-bb5c-3ee36a9d4503.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ca/df/cadfe34a-c906-42fe-bf24-a495ff7f15a8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ce/1b/ce1b8bc5-67b5-479f-859a-e25b897445c3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/99/e8/99e8ad1f-a541-4487-91d2-daea255a0c29.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/36/be/36bea55d-76f2-40c3-8340-bc8cfe93205f.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-6600 / AMD Ryzen 3 1200",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GTX 750 Ti / AMD Radeon R7 360 (2 GB VRAM)",
+      "DirectX": "Version 11",
+      "Storage": "3 GB available space",
+      "Additional Notes": "1080p @ 60 FPS, Low settings"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie",
+      "Developer": "Sunnyside Games",
+      "Platform": "PC",
+      "Game Size": "1.3 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26737506"
+    },
+    "size": "1.3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/wswgjnm7u8oq",
+    "fitgirl_url": "https://fitgirl-repacks.site/nocturnal-2/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Arcade",
+      "Jump and run",
+      "Side",
+      "2D"
+    ],
+    "company": "Sunnyside Games",
+    "updates": [],
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2847780/1432441877/d69d37e014bffdae9f7f2053aed21b54594fe936/1777042668/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Sushiamo",
+    "url": "https://steamrip.com/sushiamo-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4555040/ffb667572d4ab368654924c2b662e12b87ba1264/ss_ffb667572d4ab368654924c2b662e12b87ba1264.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4555040/65efb25afff32f8601a8ad90a49ae81a94bbd828/ss_65efb25afff32f8601a8ad90a49ae81a94bbd828.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10, 11 (64-bit)",
+      "Processor": "Dual-core 2.0 GHz",
+      "Memory": "4 GB RAM",
+      "Graphics": "DirectX 12 or Vulkan compatible, 1 GB VRAM",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Strategy",
+      "Developer": "Panello Games",
+      "Platform": "PC",
+      "Game Size": "183.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27147684"
+    },
+    "size": "183.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/i7gzv6avryi6",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Turing Complete",
+    "url": "https://steamrip.com/turing-complete-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1444480/10f0987dc0010cd1a95e99674b77bdf5ba91c948/ss_10f0987dc0010cd1a95e99674b77bdf5ba91c948.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1444480/533d92c18d804b568af50b5b5bc4700cd5a39f93/ss_533d92c18d804b568af50b5b5bc4700cd5a39f93.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS *": "Windows 7/8/10",
+      "Processor": "I5",
+      "Memory": "2 GB RAM",
+      "Graphics": "Intel UHD 630",
+      "Storage": "512 MB available space"
+    },
+    "game_info": {
+      "Genre": "Simulation, Early Access",
+      "Developer": "LevelHead",
+      "Platform": "PC",
+      "Game Size": "274.1 MB",
+      "Released By": "RUNE + CSF",
+      "Version": "Build 27439135"
+    },
+    "size": "274.1 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/qqmaw7geyzc3",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
   }
 ]
