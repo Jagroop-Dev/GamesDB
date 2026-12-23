@@ -253218,11 +253218,22 @@
   {
     "title": "Abyssal Lapidary",
     "url": "https://steamrip.com/abyssal-lapidary-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Beneath the underground city of Fathomholm, the stones are alive. Inherit the declining Vermilion House and work as a lapidary in a Victorian world of strange minerals, forgotten memories, and abyssal horrors. Appraise raw ore, cut precise facets, and craft exquisite jewellery while uncovering the secrets buried deep beneath the city. Some stones are worth a fortune. Others stare back. Master the Craft Examine raw ore, strip away waste rock, and transform it into precious gemstones. Every mineral behaves differently. Every cut matters. Craft for Strange Clients Set polished gems into jewellery for the mysterious citizens of Fathomholm. The higher your reputation climbs, the stranger your clients become. Touch the Abyss Certain minerals should never have been unearthed. Crimson veins pulse beneath the stone. Impossible flowers bloom from solid rock. Some ores seem to breathe beneath your tools. As your Perception rises, the hallucinations grow more vivid. Shapes begin appearing inside the stone. Whispers echo through empty rooms. Something waits within the dark. Explore Vermilion House Hidden passages, sealed chambers, forgotten ledgers, and a room that beats like a living heart… Piece together the truth behind Vermilion House and the crime buried within its walls. The deeper you carve, the more the abyss reveals.",
+    "cover_image": "https://i2.imageban.ru/out/2026/12/22/c97932582cfcd5e5c61cd55b282428d0.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/19c700e415dc0b3802ca74c1e380130b666870be/ss_19c700e415dc0b3802ca74c1e380130b666870be.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/26a6a844a193fb9b5ee5e9710cc13744ff7790b5/ss_26a6a844a193fb9b5ee5e9710cc13744ff7790b5.1920x1080.jpg"
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/14/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/abyssal-lapidary/screenshots/",
+      "http://s01.riotpixels.net/data/2a/81/2a810ecf-2ec5-427f-9392-748fb6f0e7d4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/84/05/8405fbde-250d-42b1-afe7-0b42425d589e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a1/04/a1043b1a-4bcf-4c98-84d6-cb3feaf00a08.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/48/44/48445a2b-d5aa-4977-9cb7-b0460cd8a6ca.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/18/bc/18bc3c7c-77b7-42d2-94dd-7475cbc0576f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6d/1f/6d1f73d3-cd42-44fd-89e1-52a96ee813fb.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS": "Windows 10 64-bit",
@@ -253243,15 +253254,20 @@
     "size": "7.9 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/oa4x3kvwedhm",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/abyssal-lapidary/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Exploration",
+      "Item crafting",
+      "First-person",
+      "3D"
+    ],
+    "company": "Light Worm, X.D. Network",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/3797790/1381350559/523a5d3bae59689af0287518a4f8b8fcb0772550/1796867411/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "10 Million Pixels",
@@ -254971,5 +254987,200 @@
     "source_cover": "fitgirl",
     "source_screenshots": "fitgirl",
     "source_description": "fitgirl"
+  },
+  {
+    "title": "Shipwrecked 64",
+    "url": "https://steamrip.com/shipwrecked-64-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2160220/ss_8b9103d9700fdb62155b006c6068c24ba8a2fec4.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2160220/ss_0b15c1dac7dc48ccb52b80b0e0b8030aa48e2cea.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Quad-Core Intel or AMD processor",
+      "Memory": "8 GB RAM",
+      "Graphics": "DirectX 11 or 12 compatible graphics card",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Strategy",
+      "Developer": "Squeaks D’Corgeh",
+      "Platform": "PC",
+      "Game Size": "1023.1 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 17482531"
+    },
+    "size": "1023.1 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/x8z83oi9qodc",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "The Forever Winter",
+    "url": "https://steamrip.com/the-forever-winter-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828860/701ec8f24ee91a3842c42dfe81121aa8fff93dd9/ss_701ec8f24ee91a3842c42dfe81121aa8fff93dd9.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2828860/fae122fb72409e484e65b21c07d744e756999b1a/ss_fae122fb72409e484e65b21c07d744e756999b1a.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64bit",
+      "Processor": "Intel Core i7-9700 / AMD Ryzen 7 3700X",
+      "Memory": "16 GB RAM",
+      "Graphics": "NVIDIA GeForce RTX 2080 Super (VRAM 8 GB) / Radeon RX 5700XT (8GB)",
+      "DirectX": "Version 12",
+      "Storage": "60 GB available space",
+      "Additional Notes": "SSD recommended"
+    },
+    "game_info": {
+      "Genre": "Action, Early Access",
+      "Developer": "Fun Dog Studios",
+      "Platform": "PC",
+      "Game Size": "36 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27212049"
+    },
+    "size": "36 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/3e4n361ymkaf",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "IT THINKS! – Build Your Own GPU",
+    "url": "https://steamrip.com/it-thinks-build-your-own-gpu-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5196330/0f1a48a338652c801a23ab5e33ee98d7d75cc239/ss_0f1a48a338652c801a23ab5e33ee98d7d75cc239.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5196330/ab128b12e0944d1ad52a99a3c240f862aef5a204/ss_ab128b12e0944d1ad52a99a3c240f862aef5a204.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 (64-bit)",
+      "Processor": "Intel i5",
+      "Memory": "2 GB RAM",
+      "Graphics": "DirectX 12 or Vulkan capable (e.g. AMD Radeon Vega 8)",
+      "DirectX": "Version 12",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, Simulation, Strategy",
+      "Developer": "Catchy",
+      "Platform": "PC",
+      "Game Size": "133.4 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27441973"
+    },
+    "size": "133.4 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/mndfj1dvnij4",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "777 HERO ~The One Who Defies Time~",
+    "url": "https://steamrip.com/777-hero-the-one-who-defies-time-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5457010/25d75384edd78cab1effc8a7f2a10831777834f0/ss_25d75384edd78cab1effc8a7f2a10831777834f0.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5457010/a46c9902352f9e7c09b7be8cb1a4696cf187dedb/ss_a46c9902352f9e7c09b7be8cb1a4696cf187dedb.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit (version 1709 or later)",
+      "Processor": "2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)",
+      "Memory": "4 GB RAM",
+      "Graphics": "Integrated graphics with DirectX 12 support (comparable to Intel UHD 620)",
+      "DirectX": "Version 12",
+      "Storage": "500 MB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, RPG, Simulation",
+      "Developer": "Deadcat123",
+      "Platform": "PC",
+      "Game Size": "474.4 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27565558"
+    },
+    "size": "474.4 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/tt7rblyysrmy",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "We March as One",
+    "url": "https://steamrip.com/we-march-as-one-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189160/8d410cdb10b32f8ad73fb4edcb948300bbf2b744/ss_8d410cdb10b32f8ad73fb4edcb948300bbf2b744.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189160/16adfc3faecacb0badd266680bc3ccc9dda40089/ss_16adfc3faecacb0badd266680bc3ccc9dda40089.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit (21H1 or newer)",
+      "Processor": "Quad-core CPU — Intel Core i5-6400 / AMD Ryzen 3 1200",
+      "Memory": "8192 MB RAM",
+      "Graphics": "Any DirectX 11 capable GPU with 1 GB VRAM (GeForce GTX 750 / Radeon R7 260 / Intel UHD 630)",
+      "DirectX": "Version 11",
+      "Storage": "2048 MB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, Simulation, Strategy",
+      "Developer": "dux",
+      "Platform": "PC",
+      "Game Size": "111.2 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26651298"
+    },
+    "size": "111.2 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/0tbo0mywkkaa",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
   }
 ]
