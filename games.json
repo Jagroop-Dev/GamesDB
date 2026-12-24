@@ -255182,5 +255182,43 @@
     "source_cover": "steamrip",
     "source_screenshots": "steamrip",
     "source_description": "steamrip"
+  },
+  {
+    "title": "AI Learns To Drive",
+    "url": "https://steamrip.com/ai-learns-to-drive-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3312030/e31f79662fab609587857256b39b9691292c2574/ss_e31f79662fab609587857256b39b9691292c2574.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3312030/ss_b46fa157edcedda203744b7d3b9e3159b7fc0d84.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS *": "Windows 11, 10, 8, 7",
+      "Processor": "Intel Core 2 Duo E8200, AMD Athlon XE BE-2300, Snapdragon X Elite",
+      "Memory": "8 GB RAM",
+      "Graphics": "Intel HD Graphics 5500 (Broadwell), AMD Radeon R5 Graphics (Kaveri)",
+      "Storage": "500 MB available space"
+    },
+    "game_info": {
+      "Genre": "Indie, Racing, Simulation",
+      "Developer": "ActivationFunction",
+      "Platform": "PC",
+      "Game Size": "198.6 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26465550"
+    },
+    "size": "198.6 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/7ujt9f6egkxm",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
   }
 ]
