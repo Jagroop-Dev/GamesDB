@@ -249763,11 +249763,22 @@
   {
     "title": "Novus Orbis",
     "url": "https://steamrip.com/novus-orbis-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Advance through the last pieces of this broken world, against an entity out of space and time Novus Orbis is a roguelike deckbuilder that encourages complex builds with deep deck combos, powerful Blessings, and a wealth of secrets to discover. Chain together cards, mitigate enemy intents, and strengthen your might and knowledge to bring order back to your land. DEEP DECKBUILDING Choose from 3 classes (Warrior, Mage and Mechanic), each with their own card pool and vastly different mechanics. Experiment with different combinations, develop powerful synergies, and create increasingly ridiculous builds. Draft over 300 Cards with a Mark-system for added abilities, earn 100 build-altering Blessings , and recruit 10 Pets to fight alongside you. CHAIN COMBOS Every card has a cost and a combo value. The order in which you play your cards matters! Chain cards together to build up powerful combos and unleash their full potential. Or strategically break the combo at the right time to get a more favorable outcome. Learn how your cards interact, plan your sequences, and find creative ways to maximize every turn! OUT OF TIME Countdown System : Enemies will not sit patiently for you to finish your turn. Every card you play brings them 1 step closer to attacking. Ending your turn advances the Countdown by 2. Plan your moves to guard against or avoid potential mid-turn attacks ! End Turns strategically to effectively manage the Countdown. Do you spend another card setting up a devastating combo, or do you deal with the immediate threat before it’s too late? CHOOSE YOUR PATH Every run takes you through a branching world of interconnected paths. Dynamic Level Difficulty : clearing a level increases its difficulty the next time you visit, while losing resets it. Managing your route and chose when and where to push your luck. Encounter many events, secrets, and special interactions for added replayability. Every action, choice and path could mean the difference between victory and defeat.",
+    "cover_image": "https://i8.imageban.ru/out/2026/12/24/d60b68c7a1e5d943f173fb187d9e7a42.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2437330/ss_c56a7a32bb015b8e726cd5310160d2e8a2c93ee6.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2437330/ss_1e7dc3e174bc2aa2f81b9ec71bf9ccb0411ad05d.1920x1080.jpg"
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/13/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/novus-orbis/screenshots/",
+      "http://s01.riotpixels.net/data/08/f8/08f84a8d-01dc-4ae7-80d9-d03961276db1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e9/a7/e9a74cca-cce9-4b24-855d-7ab4ee1bb636.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8a/9b/8a9bdc1d-522f-40cd-80d9-78c6730b81ab.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/47/0e/470e5a7f-727e-41bf-8592-dd2b478d9686.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4a/9d/4a9d0c9e-1ced-4503-9f1e-a620febb0cbd.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/50/9e/509ef50b-7372-4580-b918-bc96e5219af9.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS *": "Windows 7, 8/8.1, 10, 11",
@@ -249787,15 +249798,20 @@
     "size": "2.4 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/sqivbpw4k9q6",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/novus-orbis/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Card game",
+      "Side",
+      "2D",
+      "Turn-based"
+    ],
+    "company": "Seizo Games, 2 Left Thumbs",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2437330/1689988837/0d18534ead20c0969b747ac566525b703c7e9ec3/1794592518/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Slotbound",
