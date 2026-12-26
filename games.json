@@ -255236,5 +255236,121 @@
     "source_cover": "steamrip",
     "source_screenshots": "steamrip",
     "source_description": "steamrip"
+  },
+  {
+    "title": "Ant Mill Inc",
+    "url": "https://steamrip.com/ant-mill-inc-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399660/71a8389b42dead4b61569e530633763a6358a66f/ss_71a8389b42dead4b61569e530633763a6358a66f.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399660/8f0365af8bb3db2aef3a6aeaa14901a9bf1df7ce/ss_8f0365af8bb3db2aef3a6aeaa14901a9bf1df7ce.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit, version 21H1 or later",
+      "Processor": "Intel Core i5-6500 or AMD Ryzen 3 1200",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1050 Ti 4 GB or AMD Radeon RX 570 4 GB",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "NorthStarLight",
+      "Platform": "PC",
+      "Game Size": "620 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27555958"
+    },
+    "size": "620 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/9gqmz2jswms9",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Standard Procedures",
+    "url": "https://steamrip.com/standard-procedures-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/22c9c1f9a9e2ff69f8987972591b8f83a2e8667b/ss_22c9c1f9a9e2ff69f8987972591b8f83a2e8667b.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/e06fc02c43508c90fd0ba23782739f1176e694df/ss_e06fc02c43508c90fd0ba23782739f1176e694df.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i5-1135G7 @ 2.40GHZ",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 970",
+      "DirectX": "Version 11",
+      "Network": "Broadband Internet connection",
+      "Storage": "500 MB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Casual, Indie",
+      "Developer": "Hipton",
+      "Platform": "PC",
+      "Game Size": "239.3 MB",
+      "Released By": "OFME + CSF",
+      "Version": "Build 27664263"
+    },
+    "size": "239.3 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/ulpv5i5m4ruj",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Flight Of Nova",
+    "url": "https://steamrip.com/flight-of-nova-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1069190/ss_6e812fd6d7c4df1e3c60264eb75eff68b955cea8.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1069190/ss_fcae60b5f4e51db43094357d0cdbbea32a9007ed.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "Intel Core i5",
+      "Memory": "16 GB RAM",
+      "Graphics": "Nvidia Geforce GTX 1070",
+      "Storage": "12 GB available space"
+    },
+    "game_info": {
+      "Genre": "Simulation, Early Access",
+      "Developer": "Aerovery Lab",
+      "Platform": "PC",
+      "Game Size": "3.2 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 25295661"
+    },
+    "size": "3.2 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/k8glrncd7p17",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
   }
 ]
