@@ -255352,5 +255352,43 @@
     "source_cover": "steamrip",
     "source_screenshots": "steamrip",
     "source_description": "steamrip"
+  },
+  {
+    "title": "Bunnyrama",
+    "url": "https://steamrip.com/bunnyrama-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/567210/ss_01f89652cb4612788af756f4521bd1bb73bfa878.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/567210/ss_fffb38a022cdb63f5534cda959345e7a3e72663a.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows Vista and later",
+      "Processor": "Intel Celeron or AMD Athlon II X2/A-series",
+      "Memory": "2 MB RAM",
+      "Graphics": "Intel Graphics 3000 or later, any NVidia/AMD card",
+      "Storage": "250 MB available space",
+      "Sound Card": "Built-in sound card"
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Indie, Strategy",
+      "Developer": "Starwind Games",
+      "Platform": "PC",
+      "Game Size": "81.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 3909793"
+    },
+    "size": "81.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/blovnkdot0sw",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
   }
 ]
