@@ -251842,11 +251842,22 @@
   {
     "title": "Dinghai: The Ocean Pillar",
     "url": "https://steamrip.com/dinghai-the-ocean-pillar-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Dinghai: The Ocean Pillar is an action RPG-roguelike set in the mythic world of the Classic of Mountains and Seas, where ancient gods, demons, and forgotten powers collide. A Soul That Refused to Stay Dead Become the Abyssal Dragon, a legendary general who once served under Emperor Yan, stripped of his name, cast into exile, and slain in battle. For centuries, only a sliver of his soul survived. Now, through a forbidden curse, he seizes the body of Yi, the godson of the flood-taming hero Yu, moments before death claims them both. Reborn in a form none could have predicted, the Abyssal Dragon walks the mortal world again, carrying centuries of unfinished business and a regret that even death could not bury. Dual Weapon Combat System Armed with a dual-weapon combat system, carve your way through gods, demons, and monsters drawn from ancient Eastern mythology. Every run is a fresh trial. Unlock new abilities, discover powerful combinations, and push deeper into a world that grows stranger and more dangerous the further you go. Death is never the end. Each cycle brings new understanding, new strength, and new pieces of a truth that has been buried for ages. Re-live in the Mythical World of “Classic of Mountains and Seas” Explore a world torn apart by catastrophic floods and divine conflict. Uncover the fate of Yu, the flood hero who has vanished without a trace. And confront the question at the heart of it all: what does a soul that has survived everything still have left to fight for? Key Features: Dual-Weapon Combat — Switch freely between two weapon types during combat, building synergies and adapting your style on the go. Roguelike Depth — Every run brings new choices. Every death is a step toward something stronger. Mythic World of “Classic of Mountains and Seas” — Navigate ancient lands steeped in lore, from storm-lashed mountains to celestial islands hidden beyond the sky.",
+    "cover_image": "https://i6.imageban.ru/out/2026/12/27/d27b98e54c1b6589bf7c960936725100.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4542740/70e4f719c133f28d33ad34155e73101e1c8c9bde/ss_70e4f719c133f28d33ad34155e73101e1c8c9bde.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4542740/ee0c454476b586f080dcf0f53b8fe9b2f24be83a/ss_ee0c454476b586f080dcf0f53b8fe9b2f24be83a.1920x1080.jpg"
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/dinghai-the-ocean-pillar/screenshots/",
+      "http://s01.riotpixels.net/data/9e/62/9e6243e3-7063-4183-8412-2f6299a0b67a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/09/80/0980961e-6ad1-4169-a101-f0b46dd4da7e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ba/1e/ba1e5f71-1420-4bf4-abf4-e82e59941fcc.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ae/4a/ae4a96b0-6843-4442-bac3-425dcec8fbe4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2f/52/2f52811d-c638-4f6b-9302-6468b2a91cfe.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d4/ee/d4ee7fb9-82a3-4ceb-8631-5d09a3e1f998.jpg.240p.jpg"
     ],
     "system_requirements": {
       "notes": "Requires a 64-bit processor and operating system",
@@ -251867,15 +251878,20 @@
     "size": "13.6 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/p4npzw3a6a20",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/dinghai-the-ocean-pillar/",
+    "fitgirl_matched": true,
+    "genres": [
+      "RPG",
+      "Action RPG",
+      "Top-down",
+      "3D"
+    ],
+    "company": "Justdan International",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/4542740/1298302784/6fd2267dd5ee7c4189cc74553c7200155fd35200/1796283378/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "ForgeTax",
@@ -255381,6 +255397,83 @@
     "size": "81.7 MB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/blovnkdot0sw",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Dwarflings",
+    "url": "https://steamrip.com/dwarflings-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562330/ss_00d8d9e6e53c2fd34ac6478e5df503a1ed81daea.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/562330/ss_a396ebc5894e01025c0e25f65bf81dc2b0666362.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows Vista and later",
+      "Processor": "Intel Celeron or AMD Athlon II X2/A-series",
+      "Memory": "2 GB RAM",
+      "Graphics": "Intel Graphics 3000 or later, any NVidia/AMD card",
+      "Storage": "80 MB available space",
+      "Sound Card": "Built-in sound card"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie, RPG, Strategy",
+      "Developer": "Starwind Games",
+      "Platform": "PC",
+      "Game Size": "90.4 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 11213445"
+    },
+    "size": "90.4 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/40kgzkzu1g7m",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Screw Drivers",
+    "url": "https://steamrip.com/screw-drivers-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1279510/ss_adb0a5ef782d9f5f718b87aa9455501d95497799.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1279510/d71f4d62d93a3bb04e41805e674a2d105aaffde4/ss_d71f4d62d93a3bb04e41805e674a2d105aaffde4.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64 Bit",
+      "Processor": "3.1 GHz quad-core",
+      "Memory": "4 GB RAM",
+      "Graphics": "GTX 980",
+      "DirectX": "Version 11",
+      "Network": "Broadband Internet connection",
+      "Storage": "18 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Indie, Racing, Simulation",
+      "Developer": "Creactstudios",
+      "Platform": "PC",
+      "Game Size": "3.9 GB",
+      "Released By": "Unsteam + CSF",
+      "Version": "Build 27619911"
+    },
+    "size": "3.9 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/ol6zd4rgm88d",
     "fitgirl_url": null,
     "fitgirl_matched": false,
     "genres": [],
