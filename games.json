@@ -32015,11 +32015,22 @@
   {
     "title": "Chill with You : Lo-Fi Story",
     "url": "https://steamrip.com/chill-with-you-lo-fi-story-free-download/",
-    "description": "Chill with You : Lo-Fi Story is a work-focused sound novel game where you work at your desk alongside Satone, an imaginative girl who loves writing novels. Customize the Lofi music, ambient sounds, and scenery that reflect Satone’s emotions to enhance your focus! The more time you spend working together, the deeper your bond will grow—perhaps you’ll even connect with Satone on a deeper level…? Who’s at the door?",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Chill with You : Lo-Fi Story is a Lo-Fi Productivity Visual Novel game where you work at your desk alongside Satone, an imaginative girl who loves writing novels. Customize the Lofi music, ambient sounds, and scenery that reflect Satone’s emotions to enhance your focus! The more time you spend working together, the deeper your bond will grow—perhaps you’ll even connect with Satone on a deeper level…? Emotionally Expressive Music to Maximize Focus Whether you want to relax and work at a leisurely pace or boost your motivation with emotionally engaging melodies, Chill Talk offers a variety of original songs tailored for different work scenarios. Immerse yourself in deep focus while listening to high-quality music from talented sound artists. A Wide Variety of Nature Sounds to Awaken Your Instincts Sometimes, it’s best to turn off the music and listen to the soothing sounds of nature. Let the sound of wind, rain, and other natural elements sharpen your senses and create a deeply immersive work environment. Customize the ambient sounds to suit your preferences. Pomodoro Timer for Maximum Productivity Set up a Pomodoro timer before you start working to manage your break times effectively. Taking short, regular breaks helps maintain maximum concentration and efficiency. Satone’s Hidden Feelings During your break, take time to interact with Satone. The “precious moments” you share while working together will deepen your relationship, and if you build enough trust, she may eventually open her heart to you.",
+    "cover_image": "https://i3.imageban.ru/out/2026/12/29/5dd06ee71881bfd7affacf433e93b544.jpg",
     "screenshots": [
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/231825667934abf9a55f387352a4f55f0859bd99/ss_231825667934abf9a55f387352a4f55f0859bd99.1920x1080.jpg",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/7dfa46cfdaace4ade5eea94b19eeded6f823c8b8/ss_7dfa46cfdaace4ade5eea94b19eeded6f823c8b8.1920x1080.jpg"
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/chill-with-you-lo-fi-story/screenshots/",
+      "http://s01.riotpixels.net/data/6a/66/6a66ccd5-856c-4e02-810b-fd59d702cebf.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/1e/43/1e431e08-13fa-46d1-b4c8-0274ffee3b88.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e0/ee/e0ee666b-1fb8-4050-af78-74b95e83b5fa.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ad/6d/ad6dccd9-52a3-4ace-bfc2-e7e9b0f6be72.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ea/4e/ea4e5b34-7b8f-4390-be6e-3912f482cf48.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/fe/ee/feee1023-740d-4d00-a71b-5849ab440e8d.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS": "Windows 10/11",
@@ -32040,15 +32051,18 @@
     "size": "653 MB",
     "languages": "ENG",
     "bzzhr_url": null,
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/chill-with-you-lo-fi-story/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Incremental game",
+      "3D"
+    ],
+    "company": "Nestopi",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/3548580/1084159984/c94e7eb230b6ee1fb1535f6ee115d3a39024c39b/1750860407/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Chinatown Detective Agency",
@@ -255786,6 +255800,159 @@
     "size": "100.6 MB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/bn3icme1d4bu",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "How to Hunt",
+    "url": "https://steamrip.com/how-to-hunt-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5208540/38efc5317ef80e5ea082661133c96e114053cbb9/ss_38efc5317ef80e5ea082661133c96e114053cbb9.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5208540/d0bdd5afbaa80626b0816ff540154eb801bc6132/ss_d0bdd5afbaa80626b0816ff540154eb801bc6132.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i5-5257U, AMD Ryzen 3 1200 or equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "GeForce GTX 1050, AMD RX 460 or equivalent",
+      "Network": "Broadband Internet connection",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Indie, Simulation",
+      "Developer": "Lazy Turtle Games",
+      "Platform": "PC",
+      "Game Size": "236.1 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27135476"
+    },
+    "size": "236.1 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/dplgmpr51wv4",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Grape Stomper",
+    "url": "https://steamrip.com/grape-stomper-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4634150/f700e56680f4f8efb9f5ced0e3d73c7b96f8fd18/ss_f700e56680f4f8efb9f5ced0e3d73c7b96f8fd18.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4634150/552fc677e1e22f4f0537b3bd50ee0dfc4a9c5816/ss_552fc677e1e22f4f0537b3bd50ee0dfc4a9c5816.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "Intel Core i3-8100 or AMD Ryzen 3 1200",
+      "Memory": "4 MB RAM",
+      "Graphics": "NVIDIA GeForce GTX 960",
+      "Storage": "1500 MB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "9ION Games",
+      "Platform": "PC",
+      "Game Size": "446.3 MB",
+      "Released By": "RUNE + CSF",
+      "Version": "Build 27737394"
+    },
+    "size": "446.3 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/z64ek8ml94zs",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Tower Factory",
+    "url": "https://steamrip.com/tower-factory-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2707490/a451e13ec8cf80896ca702622b348c814556d914/ss_a451e13ec8cf80896ca702622b348c814556d914.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2707490/504a1fdee45cf51dc28726a71f41ac906b8523b7/ss_504a1fdee45cf51dc28726a71f41ac906b8523b7.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64bit",
+      "Processor": "Intel® Core™ i5-9600",
+      "Memory": "8 GB RAM",
+      "Graphics": "GTX 970 4GB / Radeon RX580 4GB or better",
+      "Storage": "500 MB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Indie, Simulation, Strategy, Early Access",
+      "Developer": "Gius Caminiti",
+      "Platform": "PC",
+      "Game Size": "251 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27453185"
+    },
+    "size": "251 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/twp9eob3pkdh",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Driving Is Hard",
+    "url": "https://steamrip.com/driving-is-hard-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3175860/ss_9117e1bd361c95d40b2983980751dc18633fc8c8.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3175860/ss_c8549176a7572276e0cceb6a75e45f1634106f01.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows 7 (64 bit) or Newer (64 bit) Windows OS",
+      "Processor": "Intel Core i5-2500K / AMD FX-6300",
+      "Memory": "4 GB RAM",
+      "Graphics": "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280",
+      "DirectX": "Version 10",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie, Racing",
+      "Developer": "Elegant Horse Studios",
+      "Platform": "PC",
+      "Game Size": "1.4 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 18025178"
+    },
+    "size": "1.4 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/sign210mbij3",
     "fitgirl_url": null,
     "fitgirl_matched": false,
     "genres": [],
