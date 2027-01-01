@@ -252499,11 +252499,22 @@
   {
     "title": "Card Cultivation",
     "url": "https://steamrip.com/card-cultivation-free-download/",
-    "description": "",
-    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "description": "Card Cultivation is a card-based simulation game set in a cultivation world. In this game, everything from characters, monsters, magical artifacts, and materials are represented by cards. Even abstract concepts such as memories, insights, and inner demons are visualized as cards. You will need to manage these various cards to re-cultivate and achieve immortality within the game. By dragging cards onto the operation table, you can execute different commands to create new cards. For example: combining materials to obtain magical artifacts, or combining insights to acquire mental techniques. The game will include over 500 cards: 100+ different magical artifacts 200+ different rare materials 50+ different mental techniques Craft magical artifacts and prepare for adventures in the martial world! Wield your sword to slay monsters and gather rare materials. Discover unparalleled magical artifacts and overpower gods and demons! Your memory is lost. Throughout the game, each action gives you the chance to retrieve lost memory fragments, uncovering parts of your lost memories, and reliving that past experience.",
+    "cover_image": "https://i7.imageban.ru/out/2026/12/31/ddc298c2a7d0c743d19480d5cff0d716.jpg",
     "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2963600/7bfc77b6e1522d67d96585ab1ca3cf486acc67ef/ss_7bfc77b6e1522d67d96585ab1ca3cf486acc67ef.1920x1080.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2963600/3ab7b8bf1dbb89754c75c03566d14474c03bb75d/ss_3ab7b8bf1dbb89754c75c03566d14474c03bb75d.1920x1080.jpg"
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/card-cultivation/screenshots/",
+      "http://s01.riotpixels.net/data/09/95/09954c44-a45a-440c-94a7-7f29ac096236.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/39/b8/39b85a2f-c525-406f-9e66-75ac75c0cd04.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/de/71/de718ff9-672c-4f46-b670-5b8f288e347e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/77/34/77342625-671e-4f77-9c6a-fa4e06251804.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f1/ce/f1ce3d0a-f171-47ff-8319-e6e6e46f12d7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/d1/39/d139835c-e544-4655-8b52-a4f91f299377.jpg.240p.jpg"
     ],
     "system_requirements": {
       "OS": "Windows 10",
@@ -252523,15 +252534,19 @@
     "size": "1.5 GB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/tjjsm5te6xtd",
-    "fitgirl_url": null,
-    "fitgirl_matched": false,
-    "genres": [],
-    "company": null,
+    "fitgirl_url": "https://fitgirl-repacks.site/card-cultivation/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Card game",
+      "2D",
+      "Turn-based"
+    ],
+    "company": "DarkIndex, IndieArk",
     "updates": [],
-    "video": null,
-    "source_cover": "steamrip",
-    "source_screenshots": "steamrip",
-    "source_description": "steamrip"
+    "video": "https://video.fastly.steamstatic.com/store_trailers/2963600/9334266/275d215197aa28dd3564ac7a1d2ce0878ab63c73/1772694960/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
   },
   {
     "title": "Attack on Titan 3",
@@ -256308,6 +256323,1213 @@
     "size": "140.3 MB",
     "languages": "ENG",
     "bzzhr_url": "https://bzzhr.to/z5n44gbvp3ix",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Bento Blocks",
+    "url": "https://steamrip.com/bento-blocks-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3311670/a3050d83184d211670bc5c3996974f4916b32117/ss_a3050d83184d211670bc5c3996974f4916b32117.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3311670/fd55cbbf21ac00acece0fb1888829d9cb949ae07/ss_fd55cbbf21ac00acece0fb1888829d9cb949ae07.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows 7 (SP1+) and Windows 10",
+      "Processor": "1.8 GHz or faster processor",
+      "Memory": "2 GB RAM",
+      "Graphics": "Direct X 11.0 compatible video card",
+      "DirectX": "Version 11",
+      "Storage": "300 MB available space",
+      "Sound Card": "Any"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie",
+      "Developer": "SOMETIMES LIMITED",
+      "Platform": "PC",
+      "Game Size": "202.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 23096256"
+    },
+    "size": "202.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/r1t3h7v872cm",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "A Place for Every Potion",
+    "url": "https://steamrip.com/a-place-for-every-potion-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189500/07753a6d4b3898834a416f00dd3f311129c22217/ss_07753a6d4b3898834a416f00dd3f311129c22217.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189500/5959872327e4bb89a6c23fff2851233255287f7d/ss_5959872327e4bb89a6c23fff2851233255287f7d.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-6600 / AMD Ryzen 3 1200",
+      "Memory": "8 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 570 (4 GB VRAM)",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "CubeQuad Games",
+      "Platform": "PC",
+      "Game Size": "459.6 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27751996"
+    },
+    "size": "459.6 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/brjrnhrc2k5q",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Apocalypter",
+    "url": "https://steamrip.com/apocalypter-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4146760/2b0bef888c6a276dc529b4d47edd5eece150ed4d/ss_2b0bef888c6a276dc529b4d47edd5eece150ed4d.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4146760/9f475412e8a42136fe5d8563dada7807e7d6e7bc/ss_9f475412e8a42136fe5d8563dada7807e7d6e7bc.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "64bit version of Windows 10 or 11",
+      "Processor": "+3 GHZ quad core processor",
+      "Memory": "8 GB RAM",
+      "Graphics": "Nvidia GeForce GT 1030 or AMD equivalent",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space",
+      "Sound Card": "DirectX Compatible Soundcard"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie, Simulation",
+      "Developer": "SawyerK Games",
+      "Platform": "PC",
+      "Game Size": "2 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27533858"
+    },
+    "size": "2 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/g8joj98l1hyb",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Caravan SandWitch",
+    "url": "https://steamrip.com/caravan-sandwitch-free-download/",
+    "description": "In Caravan SandWitch, embark on a journey across a Sci-Fi Provence-like world, driven by a mystery through your missing sister that unfolds with each step you take. Interact with the communities on Cigalo, help them with their tasks and meet new people along the way. Take your time to explore the world, whether in your van or on foot. Life is simple: no combat, no death, no timer, just you, your van, and the world. Explore a Provence-like World Equipped with your van and an array of essential tools, you set out on a quest to find your missing sister. Upgrade your van throughout your adventure and explorations to open up new passages and ruins. From navigating treacherous terrain to uncovering ancient ruins, every step of your journey brings you closer to unraveling the truth behind your sister’s disappearance. A hopeful Post-Apocalypse From a green planet to a desertic one due to human activities and sur-exploitation; discover on Cigalo the impact of humans and its population through your road trip. Meet the Reinetos, an old aboriginal species, the Robots left behind after the planet exploitation, the humans who stayed after everyone left for another planet, and the mysterious SandWitch. All of them live peacefully in Cigalo and help each other in this unwelcome environment. Meet a diverse cast of characters As you interact with the diverse characters you meet along the way, you’ll come to understand that your community is your home. Help everyone and contribute your piece to the edifice, enabling everyone to live in harmony in an environment hostile to all civilizations due to over-exploitation. A Game developed for All Plane Toast made huge importance to create a game in which everyone can feel included, representing their vision of a world where communities help each other to overcome the environmental consequences of our world. Caravan SandWitch is written with an inclusive script, that represents a real community with its people and representation.",
+    "cover_image": "https://i7.imageban.ru/out/2024/09/13/ee7420084aa0c61daee2d871e04f80d5.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/caravan-sandwitch/screenshots/",
+      "http://s01.riotpixels.net/data/7b/a8/7ba85641-02fa-4644-8a7b-1a1dd3d5dec7.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/65/71/65718bb9-2bf5-48a2-ada8-2f402192c7ed.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/5d/28/5d28e4cf-5adc-474a-a09e-cb62c3fcab7d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/99/26/9926bc5c-bc62-4730-af5a-23713f90e0c4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2d/19/2d190a2f-8c46-4ca2-91e3-b16adcbde11f.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/09/bc/09bc9d0b-2e38-4ea8-8fa5-6b6fc8e20c34.jpg.240p.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/extras/GifLandscapes.gif"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10/11",
+      "Processor": "AMD Ryzen 3 3100 / Intel Core i3-8100",
+      "Memory": "8 GB RAM",
+      "Graphics": "GeForce GTX 1050 Ti / Radeon RX 570",
+      "DirectX": "Version 11",
+      "Storage": "5 GB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Indie",
+      "Developer": "Studio Plane Toast",
+      "Platform": "PC",
+      "Game Size": "3 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27532943"
+    },
+    "size": "3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/xpzcux8qz6j8",
+    "fitgirl_url": "https://fitgirl-repacks.site/caravan-sandwitch/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Adventure",
+      "Exploration",
+      "Third-person",
+      "3D"
+    ],
+    "company": "Plane Toast, Plug in Digital",
+    "updates": [
+      {
+        "name": "Caravan_Sandwitch_Update_from_v1.12.71_to_v1.12.71.2-ElAmigos.rar",
+        "url": "https://filecrypt.cc/Container/4FC1FD68BE.html"
+      },
+      {
+        "name": "Caravan_Sandwitch_Update_from_v1.12.71.2_to_v1.12.71.10-ElAmigos.rar",
+        "url": "https://filecrypt.cc/Container/207FB15091.html"
+      },
+      {
+        "name": "Caravan.Sandwitch.Update.v1.12.71.10-RUNE.rar",
+        "url": "https://filecrypt.cc/Container/1305068F72.html"
+      },
+      {
+        "name": "Caravan.Sandwitch.Update.v1.12.71.14-RUNE.rar",
+        "url": "https://filecrypt.cc/Container/A5572B5781.html"
+      },
+      {
+        "name": "Caravan.Sandwitch.Update.v1.13.72.4-RUNE.rar",
+        "url": "https://filecrypt.cc/Container/7A38332C98.html"
+      },
+      {
+        "name": "Caravan.Sandwitch.Update.v1.13.72.18-RUNE.rar",
+        "url": "https://filecrypt.cc/Container/E3B7AA099F.html"
+      }
+    ],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Dispatch Simulator",
+    "url": "https://steamrip.com/dispatch-simulator-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5526720/58a6928e511ee61be54eb5b28e2f875414bf62c5/ss_58a6928e511ee61be54eb5b28e2f875414bf62c5.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5526720/5feecf3dbbee594b084196b21aa503609f08b52e/ss_5feecf3dbbee594b084196b21aa503609f08b52e.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i5-6500 / AMD Ryzen 3 1200",
+      "Memory": "8192 MB RAM",
+      "Graphics": "NVIDIA GTX 960 / AMD RX 470 / Intel UHD 630 (WebGL 2)",
+      "DirectX": "Version 11",
+      "Network": "Broadband Internet connection",
+      "Storage": "1500 MB available space",
+      "Additional Notes": "Internet connection required for AI caller voices, voice mode, and online co-op. A microphone is optional (voice mode)."
+    },
+    "game_info": {
+      "Genre": "Indie, Simulation",
+      "Developer": "Savage Systems",
+      "Platform": "PC",
+      "Game Size": "202.9 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27625177"
+    },
+    "size": "202.9 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/wjxnga9apvl4",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "DOOM",
+    "url": "https://steamrip.com/doom-doom-ii-free-download/",
+    "description": "The Doom Classic port is a series of official ports of Doom and Doom II initially developed by Nerve Software in cooperation with id Software and first published by Bethesda on July 26, 2019 as part of the “Year of Doom” promotional campaign. It was initially announced on stage during the QuakeCon 2019 (DoomCon) keynote presentation. The port is based on the Doom Classic codebase, but replaces the id Tech 4 shell with one based on the Unity game engine. Included Content DOOM Classic v7155 DOOM II Classic v7155 SIGIL Add-on TNT Evilution Add-on The Plutonia Experiment Add-on No Rest for The Living Add-on Ultimate DOOM – DOSBox emulated DOOM II – DOSBox emulated What’s new in Jan 9, 2020 patch: https://bethesda.net/community/topic/379020/doom-doom-ii-patch-notes",
+    "cover_image": "https://i111.fastpic.ru/big/2020/0112/b7/3237f99531b8382b8588b0d4ec4963b7.jpg",
+    "screenshots": [
+      "http://en.riotpixels.com/games/doom-i-1993/screenshots/234/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/doom-i-1993/screenshots/156/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/doom-i-1993/screenshots/126/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/doom-i-1993/screenshots/75/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/doom-i-1993/screenshots/55/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/doom-i-1993/screenshots/20/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/36/ba/36ba61cc-fec9-4f3b-a3d3-660563f4249e.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/05/62/0562d543-1e5d-4730-8b00-acebc8dec6e6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/07/84/0784ba79-0451-4ba0-bbf0-1f0e5ab63e86.png.240p.jpg",
+      "http://s01.riotpixels.net/data/f1/43/f143fe78-8712-4f79-8ab9-9b843940a49a.png.240p.jpg",
+      "http://s01.riotpixels.net/data/95/ca/95ca5a3a-b82a-4f3c-9022-1e73ddb31bb9.png.240p.jpg",
+      "http://s01.riotpixels.net/data/ff/38/ff389058-3ba3-4abb-9e81-b2a924450f0d.png.240p.jpg"
+    ],
+    "system_requirements": {},
+    "game_info": {
+      "Genre": "Action",
+      "Developer": "id Software",
+      "Platform": "PC",
+      "Game Size": "978.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 18101668"
+    },
+    "size": "978.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/nhi1odvbyrvx",
+    "fitgirl_url": "https://fitgirl-repacks.site/doom-doom-2-classic-bundle/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Shooter",
+      "First-person",
+      "3D"
+    ],
+    "company": "id Software, Nerve Software, Bethesda",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Cthulhu Saves the World",
+    "url": "https://steamrip.com/cthulhu-saves-the-world-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107310/ss_22012a76f9d47c5b58c5abb45626dbb287e1a527.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107310/ss_7645856cb9745c6a1b88fa8a4eaf65a00b7aa3e8.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows XP, Vista, 7",
+      "Processor": "1.6Ghz or higher",
+      "Memory": "1GB",
+      "Hard Disk Space": "200",
+      "Video Card": "DirectX 9.0c compatible",
+      "DirectX®": "9.0c compatible",
+      "Sound": "DirectX 9.0c compatible",
+      "Additional": "Current version of Windows Media Player"
+    },
+    "game_info": {
+      "Genre": "Indie, RPG",
+      "Developer": "Zeboyd Digital Entertainment LLC",
+      "Platform": "PC",
+      "Game Size": "227.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 25888"
+    },
+    "size": "227.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/dis9smtkvnb8",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Frog Detective 3: Corruption at Cowboy County",
+    "url": "https://steamrip.com/frog-detective-3-corruption-at-cowboy-county-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1171320/ss_7755102090e3fb4be65d1e200b485400b6aef3f4.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1171320/ss_44a2072e05c4ac0002ea6a3aac32d3eab30c1853.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows 7 or later",
+      "Processor": "x64 architecture",
+      "Memory": "1 GB RAM",
+      "Graphics": "Graphics card with at least 500MB of memory",
+      "DirectX": "Version 10",
+      "Storage": "500 MB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Indie",
+      "Developer": "Grace Bruxner",
+      "Platform": "PC",
+      "Game Size": "442.4 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 20248659"
+    },
+    "size": "442.4 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/sxtvb7unq23j",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Echoes of Mystralia",
+    "url": "https://steamrip.com/echoes-of-mystralia-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/974480/d5cee55140a97676cf649ce666e663d2af1dd444/ss_d5cee55140a97676cf649ce666e663d2af1dd444.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/974480/f9aa7561cb22e1df56d34e3c8bec53e00f031254/ss_f9aa7561cb22e1df56d34e3c8bec53e00f031254.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Quad Core 2.4 GHz",
+      "Memory": "8 GB RAM",
+      "Graphics": "GeForce GTX 1060, Radeon RX 580",
+      "Storage": "10 GB available space",
+      "Additional Notes": "Low graphics settings"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie, RPG, Early Access",
+      "Developer": "Borealys Games",
+      "Platform": "PC",
+      "Game Size": "5.6 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27153490"
+    },
+    "size": "5.6 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/00hd54159w9u",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Fantasy Blacksmith Simulator",
+    "url": "https://steamrip.com/fantasy-blacksmith-simulator-free-download/",
+    "description": "Become a Medieval blacksmith in this interactive blacksmithing simulator. Upgrade your forging equipment, unlock new exotic crafting materials, grow your business, and manage your customers – in addition to engaging forging mechanics. Strike while the iron is hot and hop in front of the forge now! In the uncertain times of the Middle Ages, every town needs its blacksmith! Pick up your hammer and heat the forge as you prepare to keep your customers pleased. From wandering knights-errant to the local butcher, everyone needs your metalworking skill. Use your knowledge to craft the finest weapons and tools around. Upgrade your workshop, expand your business, and get access to even better materials and techniques as you gain more customers. Game Features Forging – Forging is the core of all metalworking. To excel as a blacksmith, you must master furnace control, heating, hammering, tempering, and more! The interactive environment of Blacksmith Simulator makes forging a game of fast-paced multitasking, skill, and order management. Your forging prowess will affect your business, as better forging produces higher-quality items. Keep your product quality high to grow your business and attract more customers! Materials – As your forge grows, so will your selection of materials to forge with. Better weapons can be crafted as access to more exotic materials becomes available. Every day, you can venture to your own ore cave to mine what you need. When you have the money, expand your cave to uncover better ores! Customers – Reputation will make or break your blacksmithing career. Keep customers happy and provide high-quality workmanship to raise your reputation and receive more lucrative contracts! Happy customers are the key to success. Upgrade – As your business expands, so will your workshop needs. Upgrade your equipment as you progress to support your growing reputation. Better equipment is a must to use exotic ores and to complete more rewarding contracts!",
+    "cover_image": "https://i3.imageban.ru/out/2025/01/24/0855dc5fb72523d755d538c3eb788177.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/blacksmith-simulator/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/blacksmith-simulator/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/blacksmith-simulator/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/blacksmith-simulator/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/blacksmith-simulator/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/60/79/60791efe-016b-42d3-81b6-163616cda261.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/64/5a/645a4242-2488-46c8-aa46-eec0c15301e6.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e8/a6/e8a6bcb6-3ae8-4ef7-baab-6c495978e3da.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/c7/20/c72040f6-ef8d-43bd-a864-8647a1a41bed.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/43/6f/436fb43f-e338-4ae3-86e4-e310429fabaf.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10-11 64-bit",
+      "Processor": "Intel Core i3-6100 / AMD FX-6300 or equivalent",
+      "Memory": "8 GB RAM",
+      "Graphics": "Nvidia GeForce GTX 960 4GB VRAM",
+      "DirectX": "Version 11",
+      "Storage": "3 GB available space",
+      "Sound Card": "DirectX-compatible sound device",
+      "Additional Notes": "Microphone recommended for voice chat"
+    },
+    "game_info": {
+      "Genre": "Adventure, Casual, Indie, Simulation",
+      "Developer": "CozyPlay",
+      "Platform": "PC",
+      "Game Size": "2.8 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27669962"
+    },
+    "size": "2.8 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/inxbw5aaegx4",
+    "fitgirl_url": "https://fitgirl-repacks.site/blacksmith-simulator/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Lifestyle",
+      "First-person",
+      "3D"
+    ],
+    "company": "Potato Games, ForgeGames",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Garfield Kart",
+    "url": "https://steamrip.com/garfield-kart-free-download/",
+    "description": "Fire Up Your Engines, Because Garfield Is Waiting for You at the Starting Line! Ready to race against a real heavyweight? Garfield, Odie, Nermal, and the whole crew are at the starting line, raring to go! Play as one of the eight cult characters from the Garfield universe, fill up your karts, customize your look, and race away at breakneck speeds. Take a wild ride through an unhinged universe, where there’s a surprise waiting around every turn. Pirate, western, or detective: Garfield speeds through brightly colored worlds to prove that, even in his dreams, he’s the king! Use shortcuts or bonus items to change the course of races and create unforgettable moments with friends through local and online multiplayer modes. Game Features Mysteries, Treasures, and Rodeos! – Pit yourself against your friends on wacky circuits from three unique universes! Find your way through mysterious detective scenes, brave the pirate seas, or kick up dust along old cowboy trails. Meet Garfield and His Gang – Play as Garfield, Odie, Jon, and many more iconic characters from the cartoon! Each driver has their own personality, making each race a unique and immersive experience. Lasagna-esque Races with Friends! – Play against up to eight players online worldwide, or enjoy multiplayer mode for up to four players with split-screen mode! Perfect for frenzied competitions between friends or on family game nights. Customizable Karts – Pimp your ride and create a kart that is perfectly aligned with your driving style! Choose your own bumpers, wheels, and spoilers, as well as style and color for a unique touch. Strut your stuff on the track and show them who really is the king of the circuit!",
+    "cover_image": "https://i5.imageban.ru/out/2025/09/14/f27914b42d1c7163de64f62e6b88104e.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/garfield-kart-2-all-you-can-drift/screenshots/",
+      "https://en.riotpixels.com/games/garfield-kart-2-all-you-can-drift/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/garfield-kart-2-all-you-can-drift/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/garfield-kart-2-all-you-can-drift/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/garfield-kart-2-all-you-can-drift/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/garfield-kart-2-all-you-can-drift/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/ee/2d/ee2d6ce6-d71c-4078-91c2-f292b0606931.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/40/f4/40f464cd-a467-458a-91bc-48ed0961c6a1.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8b/4f/8b4f4e42-835f-46e4-aad7-803e6322de39.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/43/98/43986a17-59a6-4504-90c7-ebb85c907963.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7b/99/7b9946df-0aba-4f5e-b3ea-33e4c13557e3.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "XP, 7, Vista, 8",
+      "Processor": "Intel Core 2 Duo 2.0GHz (or equivalent)",
+      "Memory": "1 GB RAM",
+      "Graphics": "256 MB",
+      "DirectX": "Version 9.0c",
+      "Storage": "250 MB available space"
+    },
+    "game_info": {
+      "Genre": "Racing",
+      "Developer": "Artefacts Studio",
+      "Platform": "PC",
+      "Game Size": "284 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 805329"
+    },
+    "size": "284 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/vvo6rjfb476c",
+    "fitgirl_url": "https://fitgirl-repacks.site/garfield-kart-2-all-you-can-drift/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Arcade",
+      "Racing",
+      "Third-person",
+      "3D"
+    ],
+    "company": "Microids, Eden Games",
+    "updates": [],
+    "video": "https://video.akamai.steamstatic.com/store_trailers/3239650/520419823/fd4e7ad4ba13223fed25d9d5cc411998afad6996/1750883657/microtrailer.webm",
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Just Place It: Tidy Up the Cozy House",
+    "url": "https://steamrip.com/just-place-it-tidy-up-the-cozy-house-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4984150/ba1ad05f6d7b9c718bb1d74cc217d99f8a78adec/ss_ba1ad05f6d7b9c718bb1d74cc217d99f8a78adec.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4984150/8257e4ec833febfd56878917a7534613b62317a9/ss_8257e4ec833febfd56878917a7534613b62317a9.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 11 (64-bit)",
+      "Processor": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "Memory": "12 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon RX 580 (8 GB) / Intel Arc A580 (8 GB)",
+      "DirectX": "Version 12",
+      "Storage": "4 GB available space",
+      "Sound Card": "Windows compatible audio device",
+      "Additional Notes": "SSD strongly recommended."
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation",
+      "Developer": "Studio Clowder",
+      "Platform": "PC",
+      "Game Size": "3.5 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27672434"
+    },
+    "size": "3.5 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/2jd7r630c9qj",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Motorsport Manager",
+    "url": "https://steamrip.com/motorsport-manager-free-download/",
+    "description": "Have you got what it takes to become the manager of a high-performance motorsport team? Motorsport Manager is a highly detailed, best-in-class management game for fans of motorsport. You’ll hire the drivers, build the cars and embed yourself in the dynamic world of racing. Every single detail will need to be considered in order to push your way to the championship title. Split second decisions on the race track combine with carefully laid pre-race plans; everything from building and customising your car to race-day tactics will affect your path to either ultimate victory or epic failure. Stop watching, start winning and take control as the manager of your own motorsport team. Game Features The ultimate management game for fans of motorsport. Feel the thrill of race day. React in real-time and make split-second decisions to gain the edge on your rivals. Master advanced technology to customise every aspect of your car’s performance. Create a top racing team composed of drivers, managers, mechanics and designers. Step into a living, breathing world of motorsport with you at the centre.",
+    "cover_image": "http://i85.fastpic.ru/big/2016/1111/17/8facdb52aa32e0c1a751465c69354817.jpg",
+    "screenshots": [
+      "http://en.riotpixels.com/games/motorsport-manager/screenshots/12/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/motorsport-manager/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/motorsport-manager/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/motorsport-manager/screenshots/6/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/motorsport-manager/screenshots/5/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/motorsport-manager/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/e2/5b/e25bdb72-6e52-4b7b-b44b-f4fd4ee1acac.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/7a/17/7a17ad75-205c-4b4b-af80-21dec3c433c3.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/e7/e7/e7e70614-3be8-4a00-94c4-c7554ccac530.png.240p.jpg",
+      "http://s01.riotpixels.net/data/db/c4/dbc478f7-0258-4c66-986b-9dab6fb76060.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/77/e8/77e86512-4bec-4b2b-905f-50ba498c295d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ac/56/ac56f666-784f-4848-b56c-37e7f2da4625.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS *": "Microsoft Windows 7/8/10 (64-bit).",
+      "Processor": "Intel Core 2 Duo P8700 @ 2.5 GHz",
+      "Memory": "4 GB RAM",
+      "Graphics": "nVIDIA GT 335M, 512MB or AMD Radeon HD 4670, 512MB or Intel HD 4000 series",
+      "DirectX": "Version 11",
+      "Storage": "16 GB available space"
+    },
+    "game_info": {
+      "Genre": "Racing, Simulation, Sports, Strategy",
+      "Developer": "Playsport Games",
+      "Platform": "PC",
+      "Game Size": "7.3 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 2293100"
+    },
+    "size": "7.3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/uv2tfh4ds63c",
+    "fitgirl_url": "https://fitgirl-repacks.site/motorsport-manager/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Managerial",
+      "Racing",
+      "Sports",
+      "3D"
+    ],
+    "company": "Playsport Games / Sega Europe",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Nodebuster",
+    "url": "https://steamrip.com/nodebuster-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_1d341bdf6f45eb492a3e1aa75c24a241668e319f.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3107330/ss_3476fa389d59f133ea70e60393295cc7a567668e.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS *": "Windows 7 64bit",
+      "Processor": "2 GHz",
+      "Memory": "4 GB RAM",
+      "Graphics": "Vulkan 1.0",
+      "Storage": "100 MB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation, Strategy",
+      "Developer": "Goblobin",
+      "Platform": "PC",
+      "Game Size": "92 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 17003764"
+    },
+    "size": "92 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/vytj0thy1uc2",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Odd Town",
+    "url": "https://steamrip.com/odd-town-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2688780/465e21cbc7582189863a694d9800bb2c965e0d8e/ss_465e21cbc7582189863a694d9800bb2c965e0d8e.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2688780/64571b71567d50680d700f2a394b7c3d58cc263a/ss_64571b71567d50680d700f2a394b7c3d58cc263a.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows 7 or later",
+      "Processor": "2.4GHZ Dual Core Processor Or Better",
+      "Memory": "2 GB RAM",
+      "Graphics": "Version 9.0c",
+      "Storage": "1 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Indie",
+      "Developer": "The Flying Baguette",
+      "Platform": "PC",
+      "Game Size": "695.6 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27444223"
+    },
+    "size": "695.6 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/z6c3h47t2o8j",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Rock Band Simulator",
+    "url": "https://steamrip.com/rock-band-simulator-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4697880/390d3cb87c02fcfa947183228b6bc54cea915cf8/ss_390d3cb87c02fcfa947183228b6bc54cea915cf8.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4697880/e732ee38dd3882f3f945c6ce78fe893e99d61ae5/ss_e732ee38dd3882f3f945c6ce78fe893e99d61ae5.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 64-bit",
+      "Processor": "Intel Core i3-6100 / AMD Ryzen 3 1200",
+      "Memory": "4 GB RAM",
+      "Graphics": "NVIDIA GeForce GTX 750 Ti / AMD RX 460 (2 GB VRAM, DirectX 11)",
+      "DirectX": "Version 11",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Indie, Simulation",
+      "Developer": "KONTRĀST MEDIA",
+      "Platform": "PC",
+      "Game Size": "450.2 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26936780"
+    },
+    "size": "450.2 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/x4zivxnjcij1",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Rusty Lake Paradise",
+    "url": "https://steamrip.com/rusty-lake-paradise-free-download/",
+    "description": "It’s September 1, 1986. You take on the role of forty-something Meredith Weiss, who returns from the big city to her quiet hometown. She exchanges her busy career at a software company to fill in for her dad, the local mail carrier. During her two-week stay in beautiful Providence Oaks, Oregon, she runs into a few familiar faces as well as plenty of new folk. As Meredith, you get to decide who to talk to, who to befriend and perhaps even start a romantic relationship with. Whatever happens, at the end of her stint she’ll have to make up her mind: return to her demanding job in the big city, or stay in the town she grew up in? Game Features Escape to a beautiful, rustic environment without cellphones and the Internet. Drive around the lake in your dad’s trusty mail truck, or let the auto-pilot do the work. Talk to a range of engaging characters, each with their own personalities and quirks. Choose after-work activities: hang out with your friends, help out your neighbours or stay home and read a book. Experience two weeks of branching story that doesn’t shy away from slice-of-life themes. Determine your own story: there are no ‘right’ or ‘wrong’ answers or endings, simply what you want to happen.",
+    "cover_image": "https://i2.imageban.ru/out/2021/09/02/c00210c5a6f99251b7e42fdc726b8bb0.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/lake/screenshots/10/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/lake/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/lake/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/lake/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/lake/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/lake/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/3d/80/3d80291c-7b64-4147-94f7-707d7d59c210.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/bc/48/bc487b8f-57a1-4f6f-b582-b72de2ae8499.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3b/df/3bdf8309-ac0a-4727-a40c-2208580a244a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/92/cd/92cd14b0-8748-4c21-b522-a6793f48de1d.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f1/76/f1768de1-0c4e-41ad-b66a-a685633c3b83.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3a/22/3a2201c6-a8d0-49b3-8ff6-dadb5f0c1700.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Microsoft® Windows® XP/Vista/7,8, 10 or later",
+      "Processor": "1.8 Ghz Processor",
+      "Graphics": "Direct X 9.0c compatible video card",
+      "DirectX": "Version 9.0",
+      "Storage": "100 MB available space"
+    },
+    "game_info": {
+      "Genre": "Adventure, Indie",
+      "Developer": "Rusty Lake",
+      "Platform": "PC",
+      "Game Size": "129.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 2436701"
+    },
+    "size": "129.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/chx17opqct9o",
+    "fitgirl_url": "https://fitgirl-repacks.site/lake/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Adventure",
+      "Driving",
+      "Third-person",
+      "3D"
+    ],
+    "company": "Whitethorn Digital, Gamious",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Sand:box",
+    "url": "https://steamrip.com/sandbox-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2179380/ss_d025bc05b2ec61825f4c69ed7da004a9c627486b.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2179380/ss_40c92443e54a705bed9b6ad66269808fc29e3d12.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows XP / Vista / 7",
+      "Processor": "2 GHz",
+      "Memory": "1 GB RAM",
+      "Graphics": "800×600 minimum resolution, OpenGL 2.0 Support",
+      "Storage": "32 MB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Indie, Simulation, Free To Play",
+      "Developer": "smellymoo",
+      "Platform": "PC",
+      "Game Size": "53.8 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 21238121"
+    },
+    "size": "53.8 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/kl1brbuqrjqa",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Sensory Overload",
+    "url": "https://steamrip.com/sensory-overload-free-download/",
+    "description": "Revival Productions is proud to present the ultimate 6-degree-of-freedom shooter, OVERLOAD, from the creators of the classic game Descent. Overload combines intense action with awesome graphics and effects to create the ultimate zero-gravity shooter. Overload features an engaging single-player story campaign, intense survival mode, online multiplayer, VR support, and a variety of customization options to give the player an intense experience with a high degree of replayability. Destroy robots, rescue survivors, blow up the reactor, and escape before the whole thing explodes!",
+    "cover_image": "http://i105.fastpic.ru/big/2018/0603/a0/7964f5fce2e40ab2db5e1012eb49e3a0.jpg",
+    "screenshots": [
+      "http://en.riotpixels.com/games/overload/screenshots/12/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/overload/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/overload/screenshots/8/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/overload/screenshots/7/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/overload/screenshots/4/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/overload/screenshots/1/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/2d/07/2d077c99-2a01-465d-8f38-87305dce8ef4.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ff/b7/ffb76605-bb5c-4391-b3ca-0d9ba5897313.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/4a/16/4a16056d-6011-4668-ba56-fc18b02dbff8.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/b6/af/b6af4bee-bdb3-4025-af2d-f3fe2dd8fd7a.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/6c/bc/6cbcc8e6-fc73-4615-9024-147d88713424.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/dc/bf/dcbf63ef-b34f-4821-bca8-d20d7e323fe2.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Quad-core 64-bit CPU, 2.5 GHz (e.g. Intel Core i5-6500 / AMD Ryzen 3 1200)",
+      "Memory": "1024 MB RAM",
+      "Graphics": "GPU with Vulkan 1.0 support and 2 GB VRAM (e.g. NVIDIA GTX 750 Ti / AMD RX 460 / Intel Iris Xe)",
+      "Storage": "500 MB available space",
+      "Sound Card": "Any",
+      "Additional Notes": "64-bit only. Vulkan required, older cards may use Compatibility mode."
+    },
+    "game_info": {
+      "Genre": "Action, Casual, Indie",
+      "Developer": "Pancake Studios",
+      "Platform": "PC",
+      "Game Size": "179.2 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27716377"
+    },
+    "size": "179.2 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/qdeok7jrxw9v",
+    "fitgirl_url": "https://fitgirl-repacks.site/overload/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Action",
+      "Shooter",
+      "First-person",
+      "3D"
+    ],
+    "company": "Revival Productions",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "sobosuba",
+    "url": "https://steamrip.com/sobosuba-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946560/c3eaec166d70b641e730c0cb3849b3e49f079955/ss_c3eaec166d70b641e730c0cb3849b3e49f079955.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1946560/5252c507bfa0696476be60b0f17c51db70e00bba/ss_5252c507bfa0696476be60b0f17c51db70e00bba.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10",
+      "Processor": "AMD Ryzen 5 1600, Intel Core i5-10400",
+      "Memory": "2 GB RAM",
+      "Graphics": "NVIDIA GTX 1050",
+      "Storage": "200 MB available space",
+      "Additional Notes": "These minimum requirements are untested but safe estimates. It will probably run fine on weaker processors and integrated graphics."
+    },
+    "game_info": {
+      "Genre": "Casual, Indie",
+      "Developer": "keepeetron",
+      "Platform": "PC",
+      "Game Size": "99.2 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26465074"
+    },
+    "size": "99.2 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/fzs6oml49sgt",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Toukiden 2",
+    "url": "https://steamrip.com/toukiden-2-free-download/",
+    "description": "Slayers! Go forth and eradicate the Oni menace! Experience the latest hunting action game featuring a dynamic targeted destruction system! The latest installment in the hunting action series “Toukiden”. From the battlefield to the village that serves as your base of operations, the game takes place in a vast “open world”. Explore the vast world for yourself, and enjoy hunting action from an entirely new perspective. Included DLCs Toukiden 2 – Armor: Tenko Outfit Toukiden 2 – Mitama: Chikurin’in Toukiden 2 – Mitama: Sanada Masayuki Toukiden 2 – Mitama: Sanada Nobuyuki Toukiden 2 – Mitama: Sarutobi Sasuke",
+    "cover_image": "http://i89.fastpic.ru/big/2017/0323/bc/de743791e91578b323cd11ddd7f21bbc.jpg",
+    "screenshots": [
+      "http://en.riotpixels.com/games/toukiden-2/screenshots/207/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/toukiden-2/screenshots/205/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/toukiden-2/screenshots/199/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/toukiden-2/screenshots/197/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/toukiden-2/screenshots/195/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://en.riotpixels.com/games/toukiden-2/screenshots/190/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "http://s01.riotpixels.net/data/de/07/de07fa00-bc7f-4733-a5f8-3c483638a974.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/ba/45/ba454bc6-784e-49c4-a4b4-7dfdd890ab61.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/da/dc/dadc06e9-1b25-4ad9-8708-3b074c3786e9.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/8a/c9/8ac9163e-5e8c-4cc7-aef0-1af299d752bd.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a6/8d/a68d8b79-b8da-4f1b-a9b1-346f45e0937b.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/f1/4f/f14fa275-57fc-49b4-bb39-7b7aafe33315.jpg.240p.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows® 10 (64bit required)",
+      "Processor": "Core i7 870 over",
+      "Memory": "3 GB RAM",
+      "Graphics": "NVIDIA Geforce GTS 450 or better",
+      "DirectX": "Version 11",
+      "Network": "Broadband Internet connection",
+      "Storage": "17 GB available space",
+      "Sound Card": "DirectX 9.0c over",
+      "Additional Notes": "3D Accelerator chip , VRAM 1GB over"
+    },
+    "game_info": {
+      "Genre": "Action",
+      "Developer": "KOEI TECMO GAMES CO., LTD.",
+      "Platform": "PC",
+      "Game Size": "12.3 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 1726785"
+    },
+    "size": "12.3 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/0gu2twr01b6n",
+    "fitgirl_url": "https://fitgirl-repacks.site/toukiden-2-v1-0-1-dlcs/",
+    "fitgirl_matched": true,
+    "genres": [
+      "RPG",
+      "Action RPG",
+      "Third-person",
+      "3D"
+    ],
+    "company": "Omega Force / Koei Tecmo",
+    "updates": [],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Tasty Blue",
+    "url": "https://steamrip.com/tasty-blue-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345200/ss_dedde9806ebedacfd79777c20f6ba76fc2cad4bf.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345200/ss_2484b7eea750b056525a138ebfe55b5635fbf934.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows XP",
+      "Processor": "1.4 GHz",
+      "Memory": "512 MB RAM",
+      "DirectX": "Version 7.0",
+      "Storage": "30 MB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Casual, Indie",
+      "Developer": "Dingo Games",
+      "Platform": "PC",
+      "Game Size": "58.2 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 11109327"
+    },
+    "size": "58.2 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/rlv8c1nvlrtc",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Traffic Architect",
+    "url": "https://steamrip.com/traffic-architect-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5028050/1ccfa75bddc629f33157e54930500592a068dd5c/ss_1ccfa75bddc629f33157e54930500592a068dd5c.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5028050/02dbe0634e4751e0105b499c390eef3fec40980e/ss_02dbe0634e4751e0105b499c390eef3fec40980e.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS": "Windows 10 64-bit",
+      "Processor": "Dual-core 2.4 GHz (Intel Core i3 or equivalent)",
+      "Memory": "4096 MB RAM",
+      "Graphics": "Any GPU with WebGL 2.0 support (Intel HD 4000 or newer)",
+      "DirectX": "Version 11",
+      "Storage": "1000 MB available space",
+      "Sound Card": "Any"
+    },
+    "game_info": {
+      "Genre": "Simulation, Strategy",
+      "Developer": "Green Signal Games",
+      "Platform": "PC",
+      "Game Size": "216.7 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 27768034"
+    },
+    "size": "216.7 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/j8kpq1xo4jh7",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "TROLEU",
+    "url": "https://steamrip.com/troleu-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2731330/63348bf10bbe8f5b339fdb457b75277538492c81/ss_63348bf10bbe8f5b339fdb457b75277538492c81.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2731330/f1076ae1ab487de5314d0bd6293bc06ca6cf7da4/ss_f1076ae1ab487de5314d0bd6293bc06ca6cf7da4.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10 or 11",
+      "Processor": "Intel Core i3-550 or AMD Phenom II X4 965",
+      "Memory": "4 GB RAM",
+      "Graphics": "NVIDIA GeForce GTS 450, 1 GB or AMD Radeon HD 5770, 1 GB or Intel HD Graphics 630",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Casual, Indie, Simulation",
+      "Developer": "andrground",
+      "Platform": "PC",
+      "Game Size": "619.4 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 20143390"
+    },
+    "size": "619.4 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/8xxhzt92e20s",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "Trash Goblin",
+    "url": "https://steamrip.com/trash-goblin-free-download/",
+    "description": "Trash Goblin is a wholesome & cosy shopkeeping game where you uncover and clean trinkets for sale! Customise them by upcycling and more to meet the eccentric requests of your endless colourful customers. Spend your savings to upgrade your shop, buy new and better tools, and customise your space! DISCOVER PECULIAR TRINKETS – Unearth knick-knacks of all kinds by chipping away at the dirt and cruft they’re embedded inside, wrestling with different types of dirt that yield in different ways. RESTORE FORGOTTEN CURIOS TO GLORY – Scrub all these strange items up nice and clean with your sponge to get them ready for sale! UPCYLE INTO IMAGINATIVE NEW FORMS! – Customise these curios by combining Trinkets together, turning them into strange and wonderful new items! SELL TO A PARADE OF COLOURFUL CUSTOMERS – A wide range of intriguing, odd and charming customers will frequent your store, some with interesting stories to tell, others after a particular object, some just browsing… UPGRADE YOUR WORKSHOP – Spend your savings to expand your tool set, and unlock more space to work in. Buy a coffee pot to get more done in the day, a soak tub to clean up overnight, an honesty box for getting rid of unwanted trinkets, and more! TREAT YOURSELF – Customise your space, decorate your shelves however you like, get some nice plants, change up the wallpaper and bedclothes; make it your own! MAXIMUM CHILL, ZERO PRESSURE – There’s a gentle limit to how much you can do in a given day but customers will return, you can potter as much as you like, and there are no fail states. Game Features 170+ Trinkets & Accessories with 1000s of combinations & variations to find, clean, upcycle, sell and collect. 8 Tools to buy, upgrade and use across 3 Trinket-care minigames. Make life easier with the Coffee Pot, Soak Tub, and other handy gadgets. Expand your shop with shelves, storage, and more. 3 distinct locations to visit and sell in. Customise your shop with cosmetics covering bedclothes, wallpapers, and more. 33 unique NPC characters to get to know and sell to. 33 Quests to complete. Endless randomised customers. Endless gameplay. Included DLCs/Bonuses: Founder’s Pack Collector’s Gift Set Goblin Plush Trinket Spiffo Plush Trinket The Artist of Brimhaven Found Family Cosmetic Pack Soundtrack Digital Artbook",
+    "cover_image": "https://i7.imageban.ru/out/2025/06/02/f8810bb2427e8a55b5e0cae62102d51c.jpg",
+    "screenshots": [
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/19/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/15/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/11/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/9/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/3/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/2/?utm_source=emb-gfx-html&utm_medium=image&utm_campaign=rp-mass",
+      "https://en.riotpixels.com/games/trash-goblin/screenshots/",
+      "http://s01.riotpixels.net/data/7f/ae/7fae2a00-9671-4768-ab0c-c04258addb24.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a9/ad/a9ad8cab-7a06-4447-805c-7737e4bdb1bc.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/3b/bb/3bbb3b54-1f56-4f36-b303-c6d4987268ec.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a5/4e/a54eaca2-d469-4cba-b5c6-78948d3e7c80.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/2c/15/2c151bf6-689f-43cb-89bd-28a875cd3ca5.jpg.240p.jpg",
+      "http://s01.riotpixels.net/data/a1/7c/a17c2960-4ac1-4288-8ca3-b5e3b5e90c50.jpg.240p.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2407830/extras/chipping1.0.gif"
+    ],
+    "system_requirements": {
+      "OS": "Windows 10",
+      "Processor": "Intel Pentium 2GHZ or AMD equivalent",
+      "Memory": "2 GB RAM",
+      "Graphics": "DX11, DX12 capable",
+      "Storage": "3 GB available space"
+    },
+    "game_info": {
+      "Genre": "Casual, Simulation",
+      "Developer": "Spilt Milk Studios Ltd",
+      "Platform": "PC",
+      "Game Size": "2.9 GB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 26614504"
+    },
+    "size": "2.9 GB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/l9fxwe7yez3c",
+    "fitgirl_url": "https://fitgirl-repacks.site/trash-goblin/",
+    "fitgirl_matched": true,
+    "genres": [
+      "Lifestyle",
+      "First-person",
+      "3D"
+    ],
+    "company": null,
+    "updates": [
+      {
+        "name": "Trash.Goblin.The.Artist.of.Brimhaven.Update.v1.6.10044-TENOKE.rar",
+        "url": "https://filecrypt.cc/Container/60FC14B59C.html"
+      },
+      {
+        "name": "Trash.Goblin.The.Artist.of.Brimhaven.Update.v1.6.5-TENOKE.rar",
+        "url": "https://filecrypt.cc/Container/1AFB6062FF.html"
+      }
+    ],
+    "video": null,
+    "source_cover": "fitgirl",
+    "source_screenshots": "fitgirl",
+    "source_description": "fitgirl"
+  },
+  {
+    "title": "Unlucky Chicken",
+    "url": "https://steamrip.com/unlucky-chicken-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3080960/ss_6977bfd69913e4358ad2976f9efba95cbf3f8bca.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3080960/ss_bdbd6f256803e90ca92ebe757d2fb6b0743be222.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "OS *": "Windows 7, 8, 10",
+      "Processor": "i7-3770",
+      "Memory": "8 GB RAM",
+      "Graphics": "GTX660",
+      "Storage": "2 GB available space"
+    },
+    "game_info": {
+      "Genre": "Action, Adventure, Casual, Indie, RPG, Simulation, Strategy",
+      "Developer": "Kayla.Z",
+      "Platform": "PC",
+      "Game Size": "515.5 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 20740621"
+    },
+    "size": "515.5 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/p76f5q6rrlwl",
+    "fitgirl_url": null,
+    "fitgirl_matched": false,
+    "genres": [],
+    "company": null,
+    "updates": [],
+    "video": null,
+    "source_cover": "steamrip",
+    "source_screenshots": "steamrip",
+    "source_description": "steamrip"
+  },
+  {
+    "title": "VOIDFACE",
+    "url": "https://steamrip.com/voidface-free-download/",
+    "description": "",
+    "cover_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAADcAQMAAABOLJSDAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACJJREFUaIHtwTEBAAAAwqD1T20ND6AAAAAAAAAAAAAA4N8AKvgAAUFIrrEAAAAASUVORK5CYII=",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224540/8b862c91b7a4960cc8d91702fb2befe05ac5d9d8/ss_8b862c91b7a4960cc8d91702fb2befe05ac5d9d8.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224540/1884894fe425c86d1441dd2337921bb8d5111015/ss_1884894fe425c86d1441dd2337921bb8d5111015.1920x1080.jpg"
+    ],
+    "system_requirements": {
+      "notes": "Requires a 64-bit processor and operating system",
+      "OS *": "Windows 7, 64-bit",
+      "Processor": "Dual Core (2.0 GHZ)",
+      "Memory": "2 GB RAM",
+      "Graphics": "Dedicated graphics card with 512MB VRAM",
+      "DirectX": "Version 9.0c",
+      "Storage": "200 MB available space",
+      "Additional Notes": "Ensure WebGL is supported and enabled on your device."
+    },
+    "game_info": {
+      "Genre": "Action, Indie",
+      "Developer": "Frog Hat Labs",
+      "Platform": "PC",
+      "Game Size": "242.3 MB",
+      "Released By": "Goldberg + CSF",
+      "Version": "Build 25778772"
+    },
+    "size": "242.3 MB",
+    "languages": "ENG",
+    "bzzhr_url": "https://bzzhr.to/qqw2wxtvqv4p",
     "fitgirl_url": null,
     "fitgirl_matched": false,
     "genres": [],
